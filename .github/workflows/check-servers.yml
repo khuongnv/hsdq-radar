@@ -1,0 +1,42 @@
+name: Check New Funtap Servers
+
+on:
+  schedule:
+    # Chạy tự động mỗi 10 phút
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-servers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run server check script
+        env:
+          TARGET_URL: ${{ vars.TARGET_URL || 'https://nap.funtap.games/dauladailuc3d' }}
+          FUNTAP_API_URL: ${{ secrets.FUNTAP_API_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: npm run check
+
+      - name: Commit updated data/servers.json if changed
+        run: |
+          if git diff --quiet data/servers.json; then
+            echo "Không có thay đổi trong data/servers.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/servers.json
+          git commit -m "chore: update server history [skip ci]"
+          git push

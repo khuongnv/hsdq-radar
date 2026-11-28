@@ -1,0 +1,2312 @@
+{
+  "targetUrl": "https://nap.funtap.games/dauladailuc3d",
+  "lastCheckedAt": "2026-11-28T11:07:54.033Z",
+  "totalServers": 461,
+  "servers": [
+    {
+      "id": "5146258",
+      "name": "Global Server 170",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146257",
+      "name": "Global Server 169",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146256",
+      "name": "Global Server 168",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146255",
+      "name": "Global Server 167",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146254",
+      "name": "Global Server 166",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146253",
+      "name": "Global Server 165",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146252",
+      "name": "Global Server 164",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146251",
+      "name": "Global Server 163",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146250",
+      "name": "Global Server 162",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146249",
+      "name": "Global Server 161",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146248",
+      "name": "Global Server 160",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146247",
+      "name": "Global Server 159",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146246",
+      "name": "Global Server 158",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146245",
+      "name": "Global Server 157",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146244",
+      "name": "Global Server 156",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146243",
+      "name": "Global Server 155",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146242",
+      "name": "Global Server 154",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146241",
+      "name": "Global Server 153",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146240",
+      "name": "Global Server 152",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "5146145",
+      "name": "Global Server 151",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168370",
+      "name": "Global Server 150",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168369",
+      "name": "Global Server 149",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168368",
+      "name": "Global Server 148",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168367",
+      "name": "Global Server 147",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168366",
+      "name": "Global Server 146",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168365",
+      "name": "Global Server 145",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168364",
+      "name": "Global Server 144",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168363",
+      "name": "Global Server 143",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168362",
+      "name": "Global Server 142",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "4168361",
+      "name": "Global Server 141",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835826",
+      "name": "Global Server 140",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835825",
+      "name": "Global Server 139",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835824",
+      "name": "Global Server 138",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835823",
+      "name": "Global Server 137",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835822",
+      "name": "Global Server 136",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835821",
+      "name": "Global Server 135",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835820",
+      "name": "Global Server 134",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835819",
+      "name": "Global Server 133",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835818",
+      "name": "Global Server 132",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835817",
+      "name": "Global Server 131",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835816",
+      "name": "Global Server 130",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835815",
+      "name": "Global Server 129",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835814",
+      "name": "Global Server 128",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835813",
+      "name": "Global Server 127",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835812",
+      "name": "Global Server 126",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835811",
+      "name": "Global Server 125",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835810",
+      "name": "Global Server 124",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835809",
+      "name": "Global Server 123",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835808",
+      "name": "Global Server 122",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835807",
+      "name": "Global Server 121",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835806",
+      "name": "Global Server 120",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835805",
+      "name": "Global Server 119",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835804",
+      "name": "Global Server 118",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835803",
+      "name": "Global Server 117",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835802",
+      "name": "Global Server 116",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835801",
+      "name": "Global Server 115",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835800",
+      "name": "Global Server 114",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835799",
+      "name": "Global Server 113",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835798",
+      "name": "Global Server 112",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3835797",
+      "name": "Global Server 111",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696857",
+      "name": "Global Server 110",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696856",
+      "name": "Global Server 109",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696855",
+      "name": "Global Server 108",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696854",
+      "name": "Global Server 107",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696853",
+      "name": "Global Server 106",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696852",
+      "name": "Global Server 105",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696851",
+      "name": "Global Server 104",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696850",
+      "name": "Global Server 103",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696849",
+      "name": "Global Server 102",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3696848",
+      "name": "Global Server 101",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571978",
+      "name": "Global Server 100",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571977",
+      "name": "Global Server 99",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571976",
+      "name": "Global Server 98",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571975",
+      "name": "Global Server 97",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571974",
+      "name": "Global Server 96",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571973",
+      "name": "Global Server 95",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571972",
+      "name": "Global Server 94",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571971",
+      "name": "Global Server 93",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571970",
+      "name": "Global Server 92",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3571969",
+      "name": "Global Server 91",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480790",
+      "name": "Global Server 90",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480789",
+      "name": "Global Server 89",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480788",
+      "name": "Global Server 88",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480787",
+      "name": "Global Server 87",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480786",
+      "name": "Global Server 86",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480785",
+      "name": "Global Server 85",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480784",
+      "name": "Global Server 84",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480783",
+      "name": "Global Server 83",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480782",
+      "name": "Global Server 82",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3480781",
+      "name": "Global Server 81",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418085",
+      "name": "Global Server 80",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418084",
+      "name": "Global Server 79",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418083",
+      "name": "Global Server 78",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418082",
+      "name": "Global Server 77",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418081",
+      "name": "Global Server 76",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418080",
+      "name": "Global Server 75",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418079",
+      "name": "Global Server 74",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418078",
+      "name": "Global Server 73",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418077",
+      "name": "Global Server 72",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3418076",
+      "name": "Global Server 71",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324010",
+      "name": "Global Server 70",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324009",
+      "name": "Global Server 69",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324008",
+      "name": "Global Server 68",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324007",
+      "name": "Global Server 67",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324006",
+      "name": "Global Server 66",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324005",
+      "name": "Global Server 65",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324004",
+      "name": "Global Server 64",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324003",
+      "name": "Global Server 63",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324002",
+      "name": "Global Server 62",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3324001",
+      "name": "Global Server 61",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243462",
+      "name": "Global Server 60",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243461",
+      "name": "Global Server 59",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243460",
+      "name": "Global Server 58",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243459",
+      "name": "Global Server 57",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243458",
+      "name": "Global Server 56",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243457",
+      "name": "Global Server 55",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243456",
+      "name": "Global Server 54",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243455",
+      "name": "Global Server 53",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243454",
+      "name": "Global Server 52",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3243453",
+      "name": "Global Server 51",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162507",
+      "name": "Global Server 50",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162506",
+      "name": "Global Server 49",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162505",
+      "name": "Global Server 48",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162497",
+      "name": "Global Server 47",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162493",
+      "name": "Global Server 46",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162492",
+      "name": "Global Server 45",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162491",
+      "name": "Global Server 44",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162490",
+      "name": "Global Server 43",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162482",
+      "name": "Global Server 42",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3162428",
+      "name": "Global Server 41",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043569",
+      "name": "Global Server 40",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043568",
+      "name": "Global Server 39",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043566",
+      "name": "Global Server 37",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043565",
+      "name": "Global Server 36",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043564",
+      "name": "Global Server 35",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043563",
+      "name": "Global Server 34",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043562",
+      "name": "Global Server 33",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043561",
+      "name": "Global Server 32",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "3043560",
+      "name": "Global Server 31",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965808",
+      "name": "Global Server 30",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965804",
+      "name": "Global Server 29",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965803",
+      "name": "Global Server 28",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965795",
+      "name": "Global Server 27",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965794",
+      "name": "Global Server 26",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965790",
+      "name": "Global Server 25",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965789",
+      "name": "Global Server 24",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965788",
+      "name": "Global Server 23",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965777",
+      "name": "Global Server 22",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2965776",
+      "name": "Global Server 21",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937165",
+      "name": "Global Server 20",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937164",
+      "name": "Global Server 19",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937163",
+      "name": "Global Server 18",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937162",
+      "name": "Global Server 17",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937161",
+      "name": "Global Server 16",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937160",
+      "name": "Global Server 15",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937159",
+      "name": "Global Server 14",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937158",
+      "name": "Global Server 13",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937157",
+      "name": "Global Server 12",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2937156",
+      "name": "Global Server 11",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905132",
+      "name": "Global Server 10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905131",
+      "name": "Global Server 9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905130",
+      "name": "Global Server 8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905129",
+      "name": "Global Server 7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905128",
+      "name": "Global Server 6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905127",
+      "name": "Global Server 5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905126",
+      "name": "Global Server 4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905125",
+      "name": "Global Server 3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905124",
+      "name": "Global Server 2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2905123",
+      "name": "Global Server 1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838220",
+      "name": "Monster Academy 9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838219",
+      "name": "Monster Academy 8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838218",
+      "name": "Monster Academy 7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838217",
+      "name": "Monster Academy 6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838216",
+      "name": "Monster Academy 5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838215",
+      "name": "Monster Academy 4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838214",
+      "name": "Monster Academy 3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838213",
+      "name": "Monster Academy 2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2838212",
+      "name": "Monster Academy 1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2884374",
+      "name": "Điệp Tê Vũ Đồng1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783740",
+      "name": "Thương Lâm Vạn Thú10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783739",
+      "name": "Thương Lâm Vạn Thú9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783734",
+      "name": "Thương Lâm Vạn Thú8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783730",
+      "name": "Thương Lâm Vạn Thú7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783729",
+      "name": "Thương Lâm Vạn Thú6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2783728",
+      "name": "Thương Lâm Vạn Thú5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2733710",
+      "name": "Thương Lâm Vạn Thú4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2733709",
+      "name": "Thương Lâm Vạn Thú3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2672928",
+      "name": "Thương Lâm Vạn Thú2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2672927",
+      "name": "Thương Lâm Vạn Thú1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2620820",
+      "name": "Khế Ước Tuyệt Thế4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2620819",
+      "name": "Khế Ước Tuyệt Thế3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2620818",
+      "name": "Khế Ước Tuyệt Thế2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2620817",
+      "name": "Khế Ước Tuyệt Thế1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2574400",
+      "name": "Lợi Nhận Phi Vũ4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2574399",
+      "name": "Lợi Nhận Phi Vũ3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2574398",
+      "name": "Lợi Nhận Phi Vũ2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2574397",
+      "name": "Lợi Nhận Phi Vũ1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2529842",
+      "name": "Tiêu Hàn Linh Hồn4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2529841",
+      "name": "Tiêu Hàn Linh Hồn3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2529840",
+      "name": "Tiêu Hàn Linh Hồn2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2529839",
+      "name": "Tiêu Hàn Linh Hồn1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2457384",
+      "name": "Vô Định Phong Ba4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2457383",
+      "name": "Vô Định Phong Ba3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2457382",
+      "name": "Vô Định Phong Ba2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2457381",
+      "name": "Vô Định Phong Ba1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2368864",
+      "name": "Kiếm Tiên Chi Kiếm4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2368863",
+      "name": "Kiếm Tiên Chi Kiếm3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2368862",
+      "name": "Kiếm Tiên Chi Kiếm2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2368861",
+      "name": "Kiếm Tiên Chi Kiếm1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291687",
+      "name": "Thù Hoàng U Uẩn6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291686",
+      "name": "Thù Hoàng U Uẩn5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291685",
+      "name": "Thù Hoàng U Uẩn4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291684",
+      "name": "Thù Hoàng U Uẩn3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291683",
+      "name": "Thù Hoàng U Uẩn2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2291682",
+      "name": "Thù Hoàng U Uẩn1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100135",
+      "name": "Liệt Dương Hạo NhậtX",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100126",
+      "name": "Liệt Dương Hạo Nhật9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100125",
+      "name": "Liệt Dương Hạo Nhật8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100124",
+      "name": "Liệt Dương Hạo Nhật7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100123",
+      "name": "Liệt Dương Hạo Nhật6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100122",
+      "name": "Liệt Dương Hạo Nhật5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100121",
+      "name": "Liệt Dương Hạo Nhật4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100120",
+      "name": "Liệt Dương Hạo Nhật3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100119",
+      "name": "Liệt Dương Hạo Nhật2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "2100118",
+      "name": "Liệt Dương Hạo Nhật1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978728",
+      "name": "Song Dực Hổ Hồn10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978727",
+      "name": "Song Dực Hổ Hồn9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978726",
+      "name": "Song Dực Hổ Hồn8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978725",
+      "name": "Song Dực Hổ Hồn7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978724",
+      "name": "Song Dực Hổ Hồn6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978723",
+      "name": "Song Dực Hổ Hồn5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978722",
+      "name": "Song Dực Hổ Hồn4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978721",
+      "name": "Song Dực Hổ Hồn3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978720",
+      "name": "Song Dực Hổ Hồn2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1978719",
+      "name": "Song Dực Hổ Hồn1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915605",
+      "name": "Trấn Hải Thần Khúc10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915604",
+      "name": "Trấn Hải Thần Khúc9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915603",
+      "name": "Trấn Hải Thần Khúc8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915602",
+      "name": "Trấn Hải Thần Khúc7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915601",
+      "name": "Trấn Hải Thần Khúc6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915600",
+      "name": "Trấn Hải Thần Khúc5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915599",
+      "name": "Trấn Hải Thần Khúc4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915598",
+      "name": "Trấn Hải Thần Khúc3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915597",
+      "name": "Trấn Hải Thần Khúc2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1915596",
+      "name": "Trấn Hải Thần Khúc1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832867",
+      "name": "Cánh Thiên Sứ 10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832866",
+      "name": "Cánh Thiên Sứ 9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832865",
+      "name": "Cánh Thiên Sứ 8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832864",
+      "name": "Cánh Thiên Sứ 7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832863",
+      "name": "Cánh Thiên Sứ 6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832862",
+      "name": "Cánh Thiên Sứ 5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832861",
+      "name": "Cánh Thiên Sứ 4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832860",
+      "name": "Cánh Thiên Sứ 3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832859",
+      "name": "Cánh Thiên Sứ 2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1832858",
+      "name": "Cánh Thiên Sứ 1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754899",
+      "name": "Hãn Hải Triều Tịch10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754898",
+      "name": "Hãn Hải Triều Tịch9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754897",
+      "name": "Hãn Hải Triều Tịch8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754896",
+      "name": "Hãn Hải Triều Tịch7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754895",
+      "name": "Hãn Hải Triều Tịch6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754894",
+      "name": "Hãn Hải Triều Tịch5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754893",
+      "name": "Hãn Hải Triều Tịch4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754892",
+      "name": "Hãn Hải Triều Tịch3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754891",
+      "name": "Hãn Hải Triều Tịch2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1754890",
+      "name": "Hãn Hải Triều Tịch1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640475",
+      "name": "Phật Nộ Đường Liên10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640474",
+      "name": "Phật Nộ Đường Liên9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640473",
+      "name": "Phật Nộ Đường Liên8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640472",
+      "name": "Phật Nộ Đường Liên7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640471",
+      "name": "Phật Nộ Đường Liên6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640470",
+      "name": "Phật Nộ Đường Liên5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640469",
+      "name": "Phật Nộ Đường Liên4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640468",
+      "name": "Phật Nộ Đường Liên3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1640466",
+      "name": "Phật Nộ Đường Liên1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585676",
+      "name": "Nghìn Lẻ Một Đêm8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585675",
+      "name": "Nghìn Lẻ Một Đêm7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585674",
+      "name": "Nghìn Lẻ Một Đêm6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585673",
+      "name": "Nghìn Lẻ Một Đêm5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585672",
+      "name": "Nghìn Lẻ Một Đêm4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585671",
+      "name": "Nghìn Lẻ Một Đêm3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585670",
+      "name": "Nghìn Lẻ Một Đêm2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1585669",
+      "name": "Nghìn Lẻ Một Đêm1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536099",
+      "name": "Bức Dực Luân Hồi9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536098",
+      "name": "Bức Dực Luân Hồi8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536097",
+      "name": "Bức Dực Luân Hồi7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536096",
+      "name": "Bức Dực Luân Hồi6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536095",
+      "name": "Bức Dực Luân Hồi5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536094",
+      "name": "Bức Dực Luân Hồi4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536093",
+      "name": "Bức Dực Luân Hồi3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536092",
+      "name": "Bức Dực Luân Hồi2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1536091",
+      "name": "Bức Dực Luân Hồi1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501389",
+      "name": "Long Tu Châm10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501388",
+      "name": "Long Tu Châm9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501387",
+      "name": "Long Tu Châm8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501386",
+      "name": "Long Tu Châm7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501385",
+      "name": "Long Tu Châm6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501384",
+      "name": "Long Tu Châm5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501383",
+      "name": "Long Tu Châm4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501382",
+      "name": "Long Tu Châm3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501381",
+      "name": "Long Tu Châm2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1501380",
+      "name": "Long Tu Châm1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461672",
+      "name": "Gia Cát Thần Nỏ10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461671",
+      "name": "Gia Cát Thần Nỏ9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461670",
+      "name": "Gia Cát Thần Nỏ8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461669",
+      "name": "Gia Cát Thần Nỏ7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461668",
+      "name": "Gia Cát Thần Nỏ6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461667",
+      "name": "Gia Cát Thần Nỏ5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461666",
+      "name": "Gia Cát Thần Nỏ4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461665",
+      "name": "Gia Cát Thần Nỏ3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461664",
+      "name": "Gia Cát Thần Nỏ2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1461663",
+      "name": "Gia Cát Thần Nỏ1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420285",
+      "name": "Khổng Tước Linh10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420284",
+      "name": "Khổng Tước Linh9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420283",
+      "name": "Khổng Tước Linh8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420282",
+      "name": "Khổng Tước Linh7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420281",
+      "name": "Khổng Tước Linh6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420280",
+      "name": "Khổng Tước Linh5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420279",
+      "name": "Khổng Tước Linh4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420278",
+      "name": "Khổng Tước Linh3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420277",
+      "name": "Khổng Tước Linh2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1420276",
+      "name": "Khổng Tước Linh1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356549",
+      "name": "Bạo Vũ Lê Hoa Châm10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356548",
+      "name": "Bạo Vũ Lê Hoa Châm9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356547",
+      "name": "Bạo Vũ Lê Hoa Châm8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356546",
+      "name": "Bạo Vũ Lê Hoa Châm7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356545",
+      "name": "Bạo Vũ Lê Hoa Châm6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356544",
+      "name": "Bạo Vũ Lê Hoa Châm5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356543",
+      "name": "Bạo Vũ Lê Hoa Châm4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356542",
+      "name": "Bạo Vũ Lê Hoa Châm3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356541",
+      "name": "Bạo Vũ Lê Hoa Châm2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356540",
+      "name": "Bạo Vũ Lê Hoa Châm1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356539",
+      "name": "Vua Sầu10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356538",
+      "name": "Vua Sầu9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356537",
+      "name": "Vua Sầu8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356536",
+      "name": "Vua Sầu7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1356535",
+      "name": "Vua Sầu6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315993",
+      "name": "Vua Sầu5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315992",
+      "name": "Vua Sầu4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315991",
+      "name": "Vua Sầu3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315990",
+      "name": "Vua Sầu2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315989",
+      "name": "Vua Sầu1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315988",
+      "name": "Thái Thản Cự Vượn10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315987",
+      "name": "Thái Thản Cự Vượn9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315986",
+      "name": "Thái Thản Cự Vượn8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315985",
+      "name": "Thái Thản Cự Vượn7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315984",
+      "name": "Thái Thản Cự Vượn6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315983",
+      "name": "Thái Thản Cự Vượn5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315982",
+      "name": "Thái Thản Cự Vượn4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315981",
+      "name": "Thái Thản Cự Vượn3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315980",
+      "name": "Thái Thản Cự Vượn2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1315979",
+      "name": "Thái Thản Cự Vượn1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281555",
+      "name": "Địa Huyệt Ma Chu10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281554",
+      "name": "Địa Huyệt Ma Chu9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281553",
+      "name": "Địa Huyệt Ma Chu8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281552",
+      "name": "Địa Huyệt Ma Chu7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281551",
+      "name": "Địa Huyệt Ma Chu6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281550",
+      "name": "Địa Huyệt Ma Chu5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281549",
+      "name": "Địa Huyệt Ma Chu4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281548",
+      "name": "Địa Huyệt Ma Chu3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281547",
+      "name": "Địa Huyệt Ma Chu2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281546",
+      "name": "Địa Huyệt Ma Chu1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281545",
+      "name": "Nhân Diện Ma Chu10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281544",
+      "name": "Nhân Diện Ma Chu9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281543",
+      "name": "Nhân Diện Ma Chu8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281542",
+      "name": "Nhân Diện Ma Chu7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1281541",
+      "name": "Nhân Diện Ma Chu6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249111",
+      "name": "NhânDiệnMaChu5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249110",
+      "name": "NhânDiệnMaChu4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249109",
+      "name": "NhânDiệnMaChu3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249108",
+      "name": "NhânDiệnMaChu2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249107",
+      "name": "NhânDiệnMaChu1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249106",
+      "name": "QuỷĐằng10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249105",
+      "name": "QuỷĐằng9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249104",
+      "name": "QuỷĐằng8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249103",
+      "name": "QuỷĐằng7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249102",
+      "name": "QuỷĐằng6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249101",
+      "name": "QuỷĐằng5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249100",
+      "name": "QuỷĐằng4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249099",
+      "name": "QuỷĐằng3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249098",
+      "name": "QuỷĐằng2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249097",
+      "name": "QuỷĐằng1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249096",
+      "name": "MạnĐàLaXà10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249095",
+      "name": "MạnĐàLaXà9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249094",
+      "name": "MạnĐàLaXà8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249093",
+      "name": "MạnĐàLaXà7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249092",
+      "name": "MạnĐàLaXà6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249091",
+      "name": "MạnĐàLaXà5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249090",
+      "name": "MạnĐàLaXà4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249089",
+      "name": "MạnĐàLaXà3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249088",
+      "name": "MạnĐàLaXà2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249087",
+      "name": "MạnĐàLaXà1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249086",
+      "name": "ThấtBảoLưuLy10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249085",
+      "name": "ThấtBảoLưuLy9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249084",
+      "name": "ThấtBảoLưuLy8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249083",
+      "name": "ThấtBảoLưuLy7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249082",
+      "name": "ThấtBảoLưuLy6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249081",
+      "name": "ThấtBảoLưuLy5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249080",
+      "name": "ThấtBảoLưuLy4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249079",
+      "name": "ThấtBảoLưuLy3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249078",
+      "name": "ThấtBảoLưuLy2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249077",
+      "name": "ThấtBảoLưuLy1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249076",
+      "name": "ChuyênBánXúcXích10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249075",
+      "name": "ChuyênBánXúcXích9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249074",
+      "name": "ChuyênBánXúcXích8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249073",
+      "name": "ChuyênBánXúcXích7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1249072",
+      "name": "ChuyênBánXúcXích6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244301",
+      "name": "ChuyênBánXúcXích5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244300",
+      "name": "ChuyênBánXúcXích4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244299",
+      "name": "ChuyênBánXúcXích3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244298",
+      "name": "ChuyênBánXúcXích2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244297",
+      "name": "ChuyênBánXúcXích1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244296",
+      "name": "TàHỏaPhượngHoàng10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244295",
+      "name": "TàHỏaPhượngHoàng9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244294",
+      "name": "TàHỏaPhượngHoàng8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244293",
+      "name": "TàHỏaPhượngHoàng7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244292",
+      "name": "TàHỏaPhượngHoàng6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244291",
+      "name": "TàHỏaPhượngHoàng5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244290",
+      "name": "TàHỏaPhượngHoàng4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244289",
+      "name": "TàHỏaPhượngHoàng3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244288",
+      "name": "TàHỏaPhượngHoàng2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244287",
+      "name": "TàHỏaPhượngHoàng1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244286",
+      "name": "UMinhLinhMiêu10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244285",
+      "name": "UMinhLinhMiêu9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244284",
+      "name": "UMinhLinhMiêu8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244283",
+      "name": "UMinhLinhMiêu7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244282",
+      "name": "UMinhLinhMiêu6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244281",
+      "name": "UMinhLinhMiêu5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244280",
+      "name": "UMinhLinhMiêu4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244279",
+      "name": "UMinhLinhMiêu3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244278",
+      "name": "UMinhLinhMiêu2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244277",
+      "name": "UMinhLinhMiêu1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244276",
+      "name": "TàMâuBạchHổ10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244275",
+      "name": "TàMâuBạchHổ9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244274",
+      "name": "TàMâuBạchHổ8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244273",
+      "name": "TàMâuBạchHổ7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244272",
+      "name": "TàMâuBạchHổ6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244271",
+      "name": "TàMâuBạchHổ5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244270",
+      "name": "TàMâuBạchHổ4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244269",
+      "name": "TàMâuBạchHổ3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244268",
+      "name": "TàMâuBạchHổ2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1244267",
+      "name": "TàMâuBạchHổ1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243601",
+      "name": "NhuCốtMịThố10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243600",
+      "name": "NhuCốtMịThố9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243599",
+      "name": "NhuCốtMịThố8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243598",
+      "name": "NhuCốtMịThố7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243597",
+      "name": "NhuCốtMịThố6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243596",
+      "name": "NhuCốtMịThố5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243595",
+      "name": "NhuCốtMịThố4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243594",
+      "name": "NhuCốtMịThố3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243593",
+      "name": "NhuCốtMịThố2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243592",
+      "name": "NhuCốtMịThố1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243591",
+      "name": "ThiênThủTuLa10",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243590",
+      "name": "ThiênThủTuLa9",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243589",
+      "name": "ThiênThủTuLa8",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243588",
+      "name": "ThiênThủTuLa7",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243587",
+      "name": "ThiênThủTuLa6",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243586",
+      "name": "ThiênThủTuLa5",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243585",
+      "name": "ThiênThủTuLa4",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243584",
+      "name": "ThiênThủTuLa3",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1243583",
+      "name": "ThiênThủTuLa2",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    },
+    {
+      "id": "1239878",
+      "name": "Thiên Thủ Tu La1",
+      "detectedAt": "2026-11-28T11:07:54.033Z"
+    }
+  ]
+}

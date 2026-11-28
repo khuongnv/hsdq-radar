@@ -1,0 +1,13 @@
+{
+  "name": "check-hsdq",
+  "version": "1.0.0",
+  "description": "Theo dõi server mới Đấu La Đại Lục 3D (nap.funtap.games) và gửi thông báo Telegram",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-servers.js",
+    "dev": "node scripts/dev-server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

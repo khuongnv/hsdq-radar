@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đấu La Đại Lục 3D — Hồn Sư Đối Quyết | Theo dõi Máy Chủ Mới</title>
+  <link rel="icon" href="https://portal-cdn.smobgame.com/20/game/22/6233f0a2f195e.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Cinzel:wght@700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+  <!-- Ambient Soul Energy & Fireflies Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="hero-backdrop"></div>
+    <div class="soul-ring soul-ring-1"></div>
+    <div class="soul-ring soul-ring-2"></div>
+    <div class="soul-ring soul-ring-3"></div>
+    <div class="fireflies" id="fireflies"></div>
+  </div>
+
+  <!-- Top Navigation Bar (inspired by dauladailuc3d.vn) -->
+  <nav class="top-nav">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="https://cdn.smobgame.com/template/CP37/images/logo.png" alt="Đấu La Đại Lục 3D" class="nav-logo"
+          onerror="this.style.display='none'" />
+        <div class="nav-title-group">
+          <span class="nav-title">ĐẤU LA ĐẠI LỤC 3D</span>
+          <span class="nav-sub">Hồn Sư Đối Quyết • Server Radar</span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Banner -->
+    <section class="hero-card">
+      <div class="hero-content">
+        <div class="live-pill">
+          <span class="diamond-dot"></span>
+          <span>GIÁM SÁT TỰ ĐỘNG 24/7 • TELEGRAM ALERT</span>
+        </div>
+
+        <h1 class="hero-title">
+          THEO DÕI <span class="text-gold">MÁY CHỦ MỚI</span>
+        </h1>
+        <p class="hero-tagline">“KHÔNG CÓ VÕ HỒN PHẾ, CHỈ CÓ HỒN SƯ VÔ DỤNG”</p>
+        <p class="hero-desc">
+          Tự động quét danh sách máy chủ từ cổng nạp Funtap, lưu lịch sử ngày mở server
+          bằng JSON và bắn cảnh báo tức thì về kênh Telegram ngay khi khai mở máy chủ mới.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <button id="checkNowBtn" class="btn-arcane">
+          <span class="btn-glow"></span>
+          <span class="btn-text">⚔️ KIỂM TRA NGAY</span>
+        </button>
+        <span class="hero-hint">Đồng bộ trực tiếp API Funtap</span>
+      </div>
+    </section>
+
+    <!-- Ornate Stats Grid -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-corner stat-corner-tl"></div>
+        <div class="stat-corner stat-corner-br"></div>
+        <span class="stat-label">◆ TỔNG SỐ MÁY CHỦ</span>
+        <strong id="totalServers" class="stat-value text-ice">—</strong>
+      </div>
+
+      <div class="stat-card stat-card-gold">
+        <div class="stat-corner stat-corner-tl"></div>
+        <div class="stat-corner stat-corner-br"></div>
+        <span class="stat-label">◆ MÁY CHỦ MỚI NHẤT</span>
+        <strong id="latestServer" class="stat-value stat-value-sm text-gold">—</strong>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-corner stat-corner-tl"></div>
+        <div class="stat-corner stat-corner-br"></div>
+        <span class="stat-label">◆ LẦN QUÉT GẦN NHẤT</span>
+        <strong id="lastChecked" class="stat-value stat-value-sm">—</strong>
+      </div>
+    </section>
+
+    <div id="statusBanner" class="banner hidden" role="status"></div>
+
+    <!-- Server History Panel -->
+    <section class="panel">
+      <div class="panel-header">
+        <div class="section-heading">
+          <span class="flourish"></span>
+          <h2>LỊCH SỬ KHAI MỞ MÁY CHỦ</h2>
+          <span class="flourish flourish-right"></span>
+        </div>
+
+        <div class="panel-controls">
+          <div class="filter-tabs" role="tablist">
+            <button class="filter-tab active" data-filter="all">Tất cả</button>
+            <button class="filter-tab" data-filter="global">Global Server</button>
+            <button class="filter-tab" data-filter="vn">Cụm Việt Nam</button>
+          </div>
+
+          <div class="search-wrap">
+            <input id="searchInput" type="search" class="search-input" placeholder="Tìm tên hoặc ID máy chủ..."
+              autocomplete="off" />
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="server-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Tên Máy Chủ</th>
+              <th>Server ID</th>
+              <th>Thời Gian Phát Hiện</th>
+              <th>Trạng Thái</th>
+            </tr>
+          </thead>
+          <tbody id="serverTableBody">
+            <tr>
+              <td colspan="5" class="empty-cell">Đang triệu hồi danh sách máy chủ...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-divider">
+        <span class="diamond-dot"></span>
+      </div>
+      <p>
+        Đấu La Đại Lục 3D Server Monitor •
+      </p>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+
+</html>
