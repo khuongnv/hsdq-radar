@@ -36,6 +36,25 @@ async function loadEnvFile() {
 async function main() {
   await loadEnvFile();
 
+  if (process.env.TEST_TELEGRAM === 'true') {
+    console.log('[Test] Đang gửi tin nhắn test tới Telegram...');
+    const sample = [
+      {
+        id: 'TEST-9999',
+        name: 'Global Server TEST (Tin nhắn kiểm tra kết nối)',
+        detectedAt: new Date().toISOString(),
+      },
+    ];
+    const result = await sendTelegramNotification(sample);
+    if (result.sent) {
+      console.log(`[Telegram] Gửi tin nhắn test thành công (message_id: ${result.messageId}).`);
+    } else {
+      console.error(`[Telegram] Không gửi được tin nhắn test (${result.reason}).`);
+      process.exit(1);
+    }
+    return;
+  }
+
   console.log('[Check] Đang kiểm tra danh sách máy chủ...');
   const history = await readServerHistory();
   const { servers: fetchedServers, source } = await fetchServerList();

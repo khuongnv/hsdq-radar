@@ -5,6 +5,12 @@ on:
     # Chạy tự động mỗi 5 phút
     - cron: '*/5 * * * *'
   workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: 'Gửi tin nhắn test tới Telegram (không thay đổi servers.json)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -27,6 +33,7 @@ jobs:
           FUNTAP_API_URL: ${{ secrets.FUNTAP_API_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST_TELEGRAM: ${{ inputs.test_telegram == true && 'true' || 'false' }}
         run: npm run check
 
       - name: Commit updated data/servers.json if changed
