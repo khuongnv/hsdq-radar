@@ -85,7 +85,7 @@ function renderTable(query = '') {
         <td colspan="5" class="empty-cell">
           ${
             allServers.length === 0
-              ? 'Chưa có dữ liệu máy chủ. Hãy bấm "KIỂM TRA NGAY" để đồng bộ từ Funtap.'
+              ? 'Chưa có dữ liệu máy chủ. Hãy bấm "KIỂM TRA NGAY" để đồng bộ.'
               : 'Không tìm thấy máy chủ phù hợp.'
           }
         </td>
@@ -141,7 +141,7 @@ async function loadHistory() {
 
 async function checkNow() {
   checkNowBtn.disabled = true;
-  showBanner('Đang kết nối cổng nạp Funtap để quét danh sách máy chủ...', 'info');
+  showBanner('Đang quét danh sách máy chủ mới nhất...', 'info');
 
   try {
     const res = await fetch('/api/check?notify=true');
@@ -158,7 +158,7 @@ async function checkNow() {
     updateStats(data.history);
 
     if (data.fetchedCount === 0) {
-      showBanner('Không trích xuất được danh sách máy chủ từ Funtap.', 'warning');
+      showBanner('Không trích xuất được danh sách máy chủ.', 'warning');
     } else if (data.newServers.length > 0) {
       const tgNote = data.telegram?.sent
         ? ' Đã gửi cảnh báo về kênh Telegram!'
