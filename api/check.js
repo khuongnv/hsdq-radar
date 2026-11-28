@@ -10,7 +10,11 @@ export default async function handler(req, res) {
   try {
     const history = await readServerHistory();
     const { servers: fetchedServers, source } = await fetchServerList();
-    const { newServers, updatedHistory } = mergeServers(history, fetchedServers);
+    const manualCheckedAt = new Date().toISOString();
+    const { newServers, updatedHistory } = mergeServers(history, fetchedServers, manualCheckedAt);
+
+    // Giữ nguyên lastCheckedAt của job tự động 5 phút (không ghi đè bằng lần bấm tay)
+    updatedHistory.lastCheckedAt = history.lastCheckedAt;
 
     let telegramResult = { sent: false, reason: 'no_new_servers' };
     const notify = req.query?.notify === 'true';

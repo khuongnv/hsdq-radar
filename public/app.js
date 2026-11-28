@@ -1,5 +1,6 @@
 const totalServersEl = document.getElementById('totalServers');
 const latestServerEl = document.getElementById('latestServer');
+const latestServerTimeEl = document.getElementById('latestServerTime');
 const lastCheckedEl = document.getElementById('lastChecked');
 const statusBannerEl = document.getElementById('statusBanner');
 const tableBodyEl = document.getElementById('serverTableBody');
@@ -117,6 +118,12 @@ function updateStats(history) {
   allServers = Array.isArray(history.servers) ? history.servers : [];
   totalServersEl.textContent = allServers.length;
   latestServerEl.textContent = allServers.length > 0 ? allServers[0].name : '—';
+  if (latestServerTimeEl) {
+    latestServerTimeEl.textContent =
+      allServers.length > 0
+        ? `Phát hiện: ${formatDateTime(allServers[0].detectedAt)}`
+        : 'Phát hiện: —';
+  }
   lastCheckedEl.textContent = formatDateTime(history.lastCheckedAt);
   renderTable(searchInputEl.value);
 }

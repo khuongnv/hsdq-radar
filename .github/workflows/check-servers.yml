@@ -2,8 +2,8 @@ name: Check New Funtap Servers
 
 on:
   schedule:
-    # Chạy tự động mỗi 10 phút
-    - cron: '*/10 * * * *'
+    # Chạy tự động mỗi 5 phút
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:

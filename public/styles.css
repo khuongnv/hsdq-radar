@@ -459,6 +459,11 @@ body {
   font-weight: 700;
 }
 
+.stat-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
 /* Status Banner */
 .banner {
   padding: 12px 16px;
