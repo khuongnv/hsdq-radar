@@ -73,13 +73,13 @@ async function main() {
   const isFirstRun = history.servers.length === 0;
   const { newServers, updatedHistory } = mergeServers(history, fetchedServers);
 
-  await writeServerHistory(updatedHistory);
-  console.log(`[Check] Đã cập nhật data/servers.json (tổng: ${updatedHistory.totalServers} máy chủ).`);
-
   if (newServers.length === 0) {
-    console.log('[Check] Không có máy chủ mới.');
+    console.log('[Check] Không có máy chủ mới — giữ nguyên data/servers.json (không tạo commit).');
     return;
   }
+
+  await writeServerHistory(updatedHistory);
+  console.log(`[Check] Đã cập nhật data/servers.json (tổng: ${updatedHistory.totalServers} máy chủ).`);
 
   console.log(`[Check] Phát hiện ${newServers.length} máy chủ mới:`);
   for (const s of newServers) {
