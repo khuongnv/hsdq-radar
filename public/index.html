@@ -101,6 +101,14 @@
             <span class="si-label">Hồn Đạo Khí</span>
           </button>
         </div>
+
+        <div class="sidebar-group">
+          <div class="sidebar-group-title">◆ THÔNG TIN</div>
+          <button class="sidebar-item" data-view="about">
+            <span class="si-icon">ℹ️</span>
+            <span class="si-label">Giới Thiệu Dự Án</span>
+          </button>
+        </div>
       </nav>
 
       <div class="sidebar-footer">
@@ -217,9 +225,7 @@
             <span class="diamond-dot"></span>
           </div>
           <p>
-            Đấu La Đại Lục 3D • HSDQ Radar • Dữ liệu lưu tại <code>data/servers.json</code> •
-            Nguồn Wiki: <a href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer"
-              class="footer-link">https://dldl-wiki.vercel.app/</a>
+            Đấu La Đại Lục 3D • HSDQ Radar • Dữ liệu lưu tại <code>data/servers.json</code>
           </p>
         </footer>
       </div>
@@ -230,14 +236,10 @@
           <div class="hero-content">
             <div class="live-pill">
               <span class="diamond-dot"></span>
-              <span>WIKI CHUYÊN SÂU • NGUỒN: DLDL-WIKI.VERCEL.APP</span>
+              <span>WIKI CHUYÊN SÂU • ĐẤU LA ĐẠI LỤC 3D</span>
             </div>
             <h1 id="wikiTitle" class="hero-title">THƯ VIỆN HỒN SƯ</h1>
             <p id="wikiSubtitle" class="hero-desc"></p>
-            <p class="wiki-source-line">
-              📚 Nguồn dữ liệu &amp; hình ảnh:
-              <a href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer">https://dldl-wiki.vercel.app/</a>
-            </p>
           </div>
           <div class="hero-actions">
             <a id="wikiOpenNewBtn" href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-arcane btn-link-arcane">
@@ -265,14 +267,47 @@
 
           <div id="wikiContentArea" class="wiki-grid"></div>
         </section>
+      </div>
 
-        <footer class="footer">
-          <div class="footer-divider"><span class="diamond-dot"></span></div>
-          <p>
-            Nội dung &amp; hình ảnh kế thừa từ nguồn
-            <a href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="footer-link">https://dldl-wiki.vercel.app/</a>
-          </p>
-        </footer>
+      <!-- ==================== VIEW 3: ABOUT / GIỚI THIỆU DỰ ÁN ==================== -->
+      <div id="aboutView" class="container hidden">
+        <section class="hero-card">
+          <div class="hero-content">
+            <div class="live-pill">
+              <span class="diamond-dot"></span>
+              <span>GIỚI THIỆU DỰ ÁN • HSDQ RADAR &amp; WIKI</span>
+            </div>
+            <h1 class="hero-title">VỀ <span class="text-gold">HSDQ RADAR</span></h1>
+            <p class="hero-tagline">“KHÔNG CÓ VÕ HỒN PHẾ, CHỈ CÓ HỒN SƯ VÔ DỤNG”</p>
+            <p class="hero-desc">
+              Công cụ cá nhân dành cho cộng đồng người chơi Đấu La Đại Lục: Hồn Sư Đối Quyết — kết hợp giám sát khai mở máy chủ tự động 24/7 và kho tra cứu Wiki chuyên sâu trong cùng một giao diện.
+            </p>
+          </div>
+        </section>
+
+        <section class="panel" style="padding: 24px;">
+          <div class="detail-box">
+            <div class="detail-box-head">
+              <strong class="text-gold">◆ Tính Năng Chính</strong>
+            </div>
+            <div class="rich-content">
+              • <b>Radar Máy Chủ Mới 24/7</b>: Tự động kiểm tra danh sách máy chủ mới mỗi <b>5 phút</b>, lưu lịch sử ngày giờ khai mở vào file JSON tĩnh (<code>data/servers.json</code>) không cần cơ sở dữ liệu.<br>
+              • <b>Cảnh Báo Telegram Tức Thì</b>: Ngay khi phát hiện máy chủ mới, hệ thống tự động gửi thông báo kèm thời gian phát hiện về kênh Telegram.<br>
+              • <b>Wiki Tra Cứu Chuyên Sâu</b>: Tích hợp đầy đủ 7 chuyên mục — <i>Thư Viện Hồn Sư (Hồn Hoàn, Đệ Thất/Đệ Bát/Thần Kỹ, Hồn Cốt, Võ Hồn Chân Thân, Tăng Sao), Thần Thú, Hồn Hoàn Hung Thú, Nguyên Hồn Tâm, Hệ Thống Đốt Cốt, Khắc Ấn Hồn Cốt và Hồn Đạo Khí</i>.
+            </div>
+          </div>
+
+          <div class="detail-box">
+            <div class="detail-box-head">
+              <strong class="text-gold">◆ Nguồn Gốc Dữ Liệu &amp; Ghi Nhận</strong>
+            </div>
+            <div class="rich-content">
+              • Toàn bộ dữ liệu chi tiết kỹ năng, chỉ số, mô tả và hình ảnh minh họa trong các chuyên mục Wiki được kế thừa và đồng bộ từ nguồn:
+              <a href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="footer-link">https://dldl-wiki.vercel.app/</a>.<br>
+              • Dự án được xây dựng cho mục đích cá nhân / cộng đồng tra cứu phi lợi nhuận. Mọi bản quyền nội dung gốc thuộc về nhà phát hành game và tác giả trang Wiki nguồn.
+            </div>
+          </div>
+        </section>
       </div>
     </main>
   </div>
@@ -291,9 +326,6 @@
         <button id="wikiModalClose" class="sidebar-close-btn" style="display:inline-block;" aria-label="Đóng">✕</button>
       </div>
       <div id="wikiModalBody" class="wiki-modal-body"></div>
-      <div class="wiki-modal-footer">
-        Nguồn dữ liệu: <a href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="footer-link">https://dldl-wiki.vercel.app/</a>
-      </div>
     </div>
   </div>
 

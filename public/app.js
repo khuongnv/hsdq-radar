@@ -204,6 +204,7 @@ loadHistory();
 // ==================== LEFT SIDEBAR & NATIVE WIKI NAVIGATION ====================
 const radarViewEl = document.getElementById('radarView');
 const wikiViewEl = document.getElementById('wikiView');
+const aboutViewEl = document.getElementById('aboutView');
 const sidebarEl = document.getElementById('sidebar');
 const sidebarBackdropEl = document.getElementById('sidebarBackdrop');
 const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
@@ -230,13 +231,22 @@ function switchView(viewId) {
   });
   closeMobileSidebar();
 
+  if (viewId === 'about') {
+    radarViewEl?.classList.add('hidden');
+    wikiViewEl?.classList.add('hidden');
+    aboutViewEl?.classList.remove('hidden');
+    return;
+  }
+
   if (viewId === 'radar' || !targetBtn?.dataset.wikiUrl) {
     radarViewEl?.classList.remove('hidden');
     wikiViewEl?.classList.add('hidden');
+    aboutViewEl?.classList.add('hidden');
     return;
   }
 
   radarViewEl?.classList.add('hidden');
+  aboutViewEl?.classList.add('hidden');
   wikiViewEl?.classList.remove('hidden');
   if (typeof window.renderNativeWikiSection === 'function') {
     window.renderNativeWikiSection(viewId);
