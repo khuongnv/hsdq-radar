@@ -201,14 +201,9 @@ checkNowBtn.addEventListener('click', () => {
 initFireflies();
 loadHistory();
 
-// ==================== LEFT SIDEBAR & FULL WIKI NAVIGATION ====================
+// ==================== LEFT SIDEBAR & NATIVE WIKI NAVIGATION ====================
 const radarViewEl = document.getElementById('radarView');
 const wikiViewEl = document.getElementById('wikiView');
-const wikiTitleEl = document.getElementById('wikiTitle');
-const wikiIframeEl = document.getElementById('wikiIframe');
-const wikiLoadingEl = document.getElementById('wikiLoading');
-const wikiReloadBtn = document.getElementById('wikiReloadBtn');
-const wikiOpenNewBtn = document.getElementById('wikiOpenNewBtn');
 const sidebarEl = document.getElementById('sidebar');
 const sidebarBackdropEl = document.getElementById('sidebarBackdrop');
 const sidebarToggleBtn = document.getElementById('sidebarToggleBtn');
@@ -241,29 +236,12 @@ function switchView(viewId) {
     return;
   }
 
-  const wikiUrl = targetBtn.dataset.wikiUrl;
-  const wikiTitle = targetBtn.dataset.wikiTitle || 'DLDL Wiki';
-
   radarViewEl?.classList.add('hidden');
   wikiViewEl?.classList.remove('hidden');
-  wikiTitleEl.textContent = wikiTitle.toUpperCase();
-  wikiOpenNewBtn.href = wikiUrl;
-
-  if (wikiIframeEl.src !== wikiUrl) {
-    wikiLoadingEl?.classList.remove('hidden');
-    wikiIframeEl.src = wikiUrl;
+  if (typeof window.renderNativeWikiSection === 'function') {
+    window.renderNativeWikiSection(viewId);
   }
 }
-
-wikiIframeEl?.addEventListener('load', () => {
-  wikiLoadingEl?.classList.add('hidden');
-});
-
-wikiReloadBtn?.addEventListener('click', () => {
-  if (!wikiIframeEl?.src) return;
-  wikiLoadingEl?.classList.remove('hidden');
-  wikiIframeEl.src = wikiIframeEl.src;
-});
 
 document.querySelectorAll('[data-view]').forEach((el) => {
   el.addEventListener('click', (e) => {

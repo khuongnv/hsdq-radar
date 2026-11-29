@@ -461,6 +461,189 @@ body {
   }
 }
 
+/* Native Wiki Cards, Thumbnails, Rich Highlights & Detail Modal */
+.wiki-source-line {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--ice-muted);
+}
+
+.wiki-source-line a {
+  color: var(--gold-bright);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.wiki-source-line a:hover {
+  text-decoration: underline;
+}
+
+.wiki-card-clickable {
+  cursor: pointer;
+}
+
+.wiki-card-media-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.wiki-thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border-gold);
+  background: rgba(11, 17, 36, 0.9);
+  flex-shrink: 0;
+}
+
+.wiki-card-head-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.wiki-card-cta {
+  margin-top: auto;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold-ornate);
+}
+
+.wiki-single-wrap {
+  padding: 20px;
+}
+
+.detail-box {
+  background: rgba(11, 17, 36, 0.78);
+  border: 1px solid var(--border-ice);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--text-ivory);
+}
+
+.detail-box-lg {
+  padding: 20px;
+}
+
+.detail-box-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mini-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: rgba(69, 188, 202, 0.16);
+  border: 1px solid rgba(69, 188, 202, 0.4);
+  color: var(--cyan-spirit);
+}
+
+.milestone-row {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(140, 187, 239, 0.2);
+  font-size: 13px;
+}
+
+.modal-sec-title {
+  margin: 18px 0 10px;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+/* Rich tag colors matching dldl-wiki */
+.hl-red { color: #ff6b6b; font-weight: 700; }
+.hl-yellow, .hl-gold { color: var(--gold-bright); font-weight: 700; }
+.hl-orange { color: #ff9f43; font-weight: 700; }
+.hl-green { color: #4ade80; font-weight: 700; }
+.hl-blue, .hl-cyan { color: #60a5fa; font-weight: 700; }
+.hl-purple { color: #c084fc; font-weight: 700; }
+
+/* Detail Modal */
+.wiki-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(6, 10, 24, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.wiki-modal-dialog {
+  width: 100%;
+  max-width: 780px;
+  max-height: 88vh;
+  background: linear-gradient(160deg, #131f42, #0b1124);
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+  display: flex;
+  flex-direction: column;
+}
+
+.wiki-modal-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-ice);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.wiki-modal-head-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.wiki-modal-img {
+  width: 58px;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--border-gold);
+}
+
+.wiki-modal-title {
+  margin: 0 0 2px;
+  font-size: 18px;
+  color: var(--gold-bright);
+}
+
+.wiki-modal-body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.wiki-modal-footer {
+  padding: 10px 20px;
+  border-top: 1px solid var(--border-ice);
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: right;
+}
+
 .nav-brand {
   display: flex;
   align-items: center;

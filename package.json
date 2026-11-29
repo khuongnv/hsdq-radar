@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "check": "node scripts/check-servers.js",
-    "dev": "node scripts/dev-server.js"
+    "dev": "node scripts/dev-server.js",
+    "sync-wiki": "node scripts/sync-wiki.js"
   },
   "engines": {
     "node": ">=18.0.0"
