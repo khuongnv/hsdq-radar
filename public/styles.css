@@ -175,6 +175,269 @@ body {
   display: flex;
   align-items: center;
   gap: 12px;
+  text-decoration: none;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-item {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--ice-muted);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.18s ease;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: var(--gold-bright);
+  background: rgba(39, 57, 113, 0.55);
+  border-color: var(--border-gold);
+}
+
+.caret {
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 280px;
+  background: rgba(12, 18, 40, 0.97);
+  border: 1px solid var(--border-gold);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+  padding: 8px;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 40;
+  backdrop-filter: blur(14px);
+}
+
+.nav-dropdown:hover .dropdown-panel,
+.nav-dropdown:focus-within .dropdown-panel,
+.nav-dropdown.open .dropdown-panel {
+  display: flex;
+}
+
+.dropdown-item {
+  background: transparent;
+  border: 1px solid transparent;
+  text-align: left;
+  padding: 10px 12px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: inherit;
+  transition: all 0.15s ease;
+}
+
+.dropdown-item:hover,
+.dropdown-item.active {
+  background: rgba(47, 109, 176, 0.25);
+  border-color: var(--border-ice);
+}
+
+.dd-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold-ornate);
+}
+
+.dd-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: rgba(39, 57, 113, 0.6);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-bright);
+  font-size: 20px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.mobile-drawer {
+  background: rgba(11, 17, 36, 0.98);
+  border-top: 1px solid var(--border-ice);
+  padding: 14px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mobile-drawer.hidden,
+.hidden {
+  display: none !important;
+}
+
+.mobile-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mobile-group-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-ornate);
+}
+
+.mobile-item {
+  background: rgba(39, 57, 113, 0.28);
+  border: 1px solid var(--border-ice);
+  color: var(--text-main);
+  text-align: left;
+  padding: 9px 12px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mobile-item.active {
+  border-color: var(--gold-bright);
+  color: var(--gold-pale);
+  background: rgba(39, 57, 113, 0.65);
+}
+
+/* Wiki View Cards & Level Bar */
+.btn-link-arcane {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.level-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.level-pill {
+  background: rgba(11, 17, 36, 0.85);
+  border: 1px solid var(--border-ice);
+  color: var(--ice-mist);
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.level-pill.active {
+  background: var(--gold-bright);
+  color: var(--navy-deep);
+  border-color: var(--gold-bright);
+}
+
+.wiki-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.wiki-card {
+  position: relative;
+  background: linear-gradient(155deg, rgba(22, 36, 76, 0.85), rgba(11, 17, 36, 0.92));
+  border: 1px solid var(--border-ice);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.16s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wiki-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-ornate);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.wiki-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.wiki-card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-ivory);
+}
+
+.rarity-badge {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border: 1px solid var(--border-gold);
+  background: rgba(252, 211, 59, 0.16);
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+.wiki-role {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cyan-spirit);
+}
+
+.wiki-desc {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.wiki-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.wiki-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: rgba(140, 187, 239, 0.12);
+  border: 1px solid rgba(140, 187, 239, 0.25);
+  color: var(--ice-mist);
+}
+
+@media (max-width: 900px) {
+  .nav-menu {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
 }
 
 .nav-logo {

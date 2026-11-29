@@ -1,19 +1,18 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Đấu La Đại Lục 3D — Hồn Sư Đối Quyết | Theo dõi Máy Chủ Mới</title>
+  <title>Đấu La Đại Lục 3D — HSDQ Radar &amp; Wiki Chuyên Sâu</title>
   <link rel="icon" href="https://portal-cdn.smobgame.com/20/game/22/6233f0a2f195e.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Cinzel:wght@700;800&display=swap"
-    rel="stylesheet" />
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="/styles.css" />
 </head>
-
 <body>
   <!-- Ambient Soul Energy & Fireflies Layer -->
   <div class="ambient-bg" aria-hidden="true">
@@ -24,130 +23,266 @@
     <div class="fireflies" id="fireflies"></div>
   </div>
 
-  <!-- Top Navigation Bar (inspired by dauladailuc3d.vn) -->
+  <!-- Top Navigation Bar with Deep Multi-Level Menu -->
   <nav class="top-nav">
     <div class="nav-inner">
-      <div class="nav-brand">
-        <img src="https://cdn.smobgame.com/template/CP37/images/logo.png" alt="Đấu La Đại Lục 3D" class="nav-logo"
-          onerror="this.style.display='none'" />
+      <a href="#radar" class="nav-brand" data-view="radar">
+        <img
+          src="https://cdn.smobgame.com/template/CP37/images/logo.png"
+          alt="Đấu La Đại Lục 3D"
+          class="nav-logo"
+          onerror="this.style.display='none'"
+        />
         <div class="nav-title-group">
           <span class="nav-title">ĐẤU LA ĐẠI LỤC 3D</span>
-          <span class="nav-sub">Hồn Sư Đối Quyết • Server Radar</span>
+          <span class="nav-sub">Hồn Sư Đối Quyết • Radar &amp; Wiki</span>
         </div>
+      </a>
+
+      <!-- Desktop Deep Menu -->
+      <div class="nav-menu" id="desktopNav">
+        <button class="nav-item active" data-view="radar">
+          📡 Radar Máy Chủ
+        </button>
+
+        <div class="nav-dropdown">
+          <button class="nav-item nav-dropdown-toggle" type="button">
+            ⚔️ Nhân Vật &amp; Thần Thú <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-panel">
+            <button class="dropdown-item" data-view="soul-masters">
+              <span class="dd-title">Thư Viện Hồn Sư</span>
+              <span class="dd-desc">Kỹ năng, Hồn Hoàn, Đệ Thất Hồn Kỹ &amp; 6 Hồn Cốt</span>
+            </button>
+            <button class="dropdown-item" data-view="than-thu">
+              <span class="dd-title">Thần Thú</span>
+              <span class="dd-desc">Tra cứu SP+ / SP / SSR+ &amp; hiệu ứng lĩnh vực</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-item nav-dropdown-toggle" type="button">
+            🔮 Hồn Hoàn &amp; Hồn Tâm <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-panel">
+            <button class="dropdown-item" data-view="hon-hoan-hung-thu">
+              <span class="dd-title">Hồn Hoàn Hung Thú</span>
+              <span class="dd-desc">Loại thường &amp; Kết hợp theo từng hệ phái</span>
+            </button>
+            <button class="dropdown-item" data-view="nguyen-hon-tam">
+              <span class="dd-title">Nguyên Hồn Tâm</span>
+              <span class="dd-desc">Chỉ số &amp; hiệu ứng kích hoạt SP / SSR+ / SSR</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button class="nav-item nav-dropdown-toggle" type="button">
+            🦴 Hồn Cốt &amp; Bảo Vật <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-panel">
+            <button class="dropdown-item" data-view="dot-cot">
+              <span class="dd-title">Hệ Thống Đốt Cốt</span>
+              <span class="dd-desc">Cơ chế Cấp 1 → 6 &amp; E theo 4 hệ phái</span>
+            </button>
+            <button class="dropdown-item" data-view="khac-an-hon-cot">
+              <span class="dd-title">Khắc Ấn Hồn Cốt</span>
+              <span class="dd-desc">Cường/Mẫn, Hỗ Trợ/Phòng Ngự, Khống Chế &amp; SP</span>
+            </button>
+            <button class="dropdown-item" data-view="hon-dao-khi">
+              <span class="dd-title">Hồn Đạo Khí</span>
+              <span class="dd-desc">Bảo vật &amp; các mốc hiệu ứng độc quyền</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Mở menu">
+        ☰
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobileDrawer" class="mobile-drawer hidden">
+      <div class="mobile-group">
+        <div class="mobile-group-title">Giám Sát</div>
+        <button class="mobile-item active" data-view="radar">📡 Radar Máy Chủ Mới</button>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title">⚔️ Nhân Vật &amp; Thần Thú</div>
+        <button class="mobile-item" data-view="soul-masters">Thư Viện Hồn Sư</button>
+        <button class="mobile-item" data-view="than-thu">Thần Thú</button>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title">🔮 Hồn Hoàn &amp; Hồn Tâm</div>
+        <button class="mobile-item" data-view="hon-hoan-hung-thu">Hồn Hoàn Hung Thú</button>
+        <button class="mobile-item" data-view="nguyen-hon-tam">Nguyên Hồn Tâm</button>
+      </div>
+      <div class="mobile-group">
+        <div class="mobile-group-title">🦴 Hồn Cốt &amp; Bảo Vật</div>
+        <button class="mobile-item" data-view="dot-cot">Hệ Thống Đốt Cốt</button>
+        <button class="mobile-item" data-view="khac-an-hon-cot">Khắc Ấn Hồn Cốt</button>
+        <button class="mobile-item" data-view="hon-dao-khi">Hồn Đạo Khí</button>
       </div>
     </div>
   </nav>
 
   <main class="container">
-    <!-- Hero Banner -->
-    <section class="hero-card">
-      <div class="hero-content">
-        <div class="live-pill">
-          <span class="diamond-dot"></span>
-          <span>GIÁM SÁT TỰ ĐỘNG 24/7 • TELEGRAM ALERT</span>
-        </div>
-
-        <h1 class="hero-title">
-          THEO DÕI <span class="text-gold">MÁY CHỦ MỚI</span>
-        </h1>
-        <p class="hero-tagline">“KHÔNG CÓ VÕ HỒN PHẾ, CHỈ CÓ HỒN SƯ VÔ DỤNG”</p>
-        <p class="hero-desc">
-          Tự động quét danh sách máy chủ mới nhất, lưu lịch sử ngày mở server
-          và bắn cảnh báo tức thì về kênh Telegram ngay khi khai mở máy chủ mới.
-        </p>
-      </div>
-
-      <div class="hero-actions">
-        <button id="checkNowBtn" class="btn-arcane">
-          <span class="btn-glow"></span>
-          <span class="btn-text">⚔️ KIỂM TRA NGAY</span>
-        </button>
-        <span class="hero-hint">Đồng bộ trực tiếp theo thời gian thực</span>
-      </div>
-    </section>
-
-    <!-- Ornate Stats Grid -->
-    <section class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-corner stat-corner-tl"></div>
-        <div class="stat-corner stat-corner-br"></div>
-        <span class="stat-label">◆ TỔNG SỐ MÁY CHỦ</span>
-        <strong id="totalServers" class="stat-value text-ice">—</strong>
-      </div>
-
-      <div class="stat-card stat-card-gold">
-        <div class="stat-corner stat-corner-tl"></div>
-        <div class="stat-corner stat-corner-br"></div>
-        <span class="stat-label">◆ MÁY CHỦ MỚI NHẤT</span>
-        <strong id="latestServer" class="stat-value stat-value-sm text-gold">—</strong>
-        <span id="latestServerTime" class="stat-sub">Phát hiện: —</span>
-      </div>
-
-      <div class="stat-card">
-        <div class="stat-corner stat-corner-tl"></div>
-        <div class="stat-corner stat-corner-br"></div>
-        <span class="stat-label">◆ LẦN QUÉT GẦN NHẤT</span>
-        <strong id="lastChecked" class="stat-value stat-value-sm">—</strong>
-        <span class="stat-sub">Job tự động mỗi 5 phút</span>
-      </div>
-    </section>
-
-    <div id="statusBanner" class="banner hidden" role="status"></div>
-
-    <!-- Server History Panel -->
-    <section class="panel">
-      <div class="panel-header">
-        <div class="section-heading">
-          <span class="flourish"></span>
-          <h2>LỊCH SỬ KHAI MỞ MÁY CHỦ</h2>
-          <span class="flourish flourish-right"></span>
-        </div>
-
-        <div class="panel-controls">
-          <div class="filter-tabs" role="tablist">
-            <button class="filter-tab active" data-filter="all">Tất cả</button>
-            <button class="filter-tab" data-filter="global">Global Server</button>
-            <button class="filter-tab" data-filter="vn">Cụm Việt Nam</button>
+    <!-- ==================== VIEW 1: RADAR MÁY CHỦ ==================== -->
+    <div id="radarView">
+      <section class="hero-card">
+        <div class="hero-content">
+          <div class="live-pill">
+            <span class="diamond-dot"></span>
+            <span>GIÁM SÁT TỰ ĐỘNG 24/7 • TELEGRAM ALERT</span>
           </div>
 
-          <div class="search-wrap">
-            <input id="searchInput" type="search" class="search-input" placeholder="Tìm tên hoặc ID máy chủ..."
-              autocomplete="off" />
+          <h1 class="hero-title">
+            THEO DÕI <span class="text-gold">MÁY CHỦ MỚI</span>
+          </h1>
+          <p class="hero-tagline">“KHÔNG CÓ VÕ HỒN PHẾ, CHỈ CÓ HỒN SƯ VÔ DỤNG”</p>
+          <p class="hero-desc">
+            Tự động quét danh sách máy chủ mới nhất, lưu lịch sử ngày mở server
+            và bắn cảnh báo tức thì về kênh Telegram ngay khi khai mở máy chủ mới.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <button id="checkNowBtn" class="btn-arcane">
+            <span class="btn-glow"></span>
+            <span class="btn-text">⚔️ KIỂM TRA NGAY</span>
+          </button>
+          <span class="hero-hint">Đồng bộ trực tiếp theo thời gian thực</span>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-corner stat-corner-tl"></div>
+          <div class="stat-corner stat-corner-br"></div>
+          <span class="stat-label">◆ TỔNG SỐ MÁY CHỦ</span>
+          <strong id="totalServers" class="stat-value text-ice">—</strong>
+        </div>
+
+        <div class="stat-card stat-card-gold">
+          <div class="stat-corner stat-corner-tl"></div>
+          <div class="stat-corner stat-corner-br"></div>
+          <span class="stat-label">◆ MÁY CHỦ MỚI NHẤT</span>
+          <strong id="latestServer" class="stat-value stat-value-sm text-gold">—</strong>
+          <span id="latestServerTime" class="stat-sub">Phát hiện: —</span>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-corner stat-corner-tl"></div>
+          <div class="stat-corner stat-corner-br"></div>
+          <span class="stat-label">◆ LẦN QUÉT GẦN NHẤT</span>
+          <strong id="lastChecked" class="stat-value stat-value-sm">—</strong>
+          <span class="stat-sub">Job tự động mỗi 5 phút</span>
+        </div>
+      </section>
+
+      <div id="statusBanner" class="banner hidden" role="status"></div>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div class="section-heading">
+            <span class="flourish"></span>
+            <h2>LỊCH SỬ KHAI MỞ MÁY CHỦ</h2>
+            <span class="flourish flourish-right"></span>
+          </div>
+
+          <div class="panel-controls">
+            <div class="filter-tabs" role="tablist">
+              <button class="filter-tab active" data-filter="all">Tất cả</button>
+              <button class="filter-tab" data-filter="global">Global Server</button>
+              <button class="filter-tab" data-filter="vn">Cụm Việt Nam</button>
+            </div>
+
+            <div class="search-wrap">
+              <input
+                id="searchInput"
+                type="search"
+                class="search-input"
+                placeholder="Tìm tên hoặc ID máy chủ..."
+                autocomplete="off"
+              />
+            </div>
           </div>
         </div>
-      </div>
 
-      <div class="table-wrap">
-        <table class="server-table">
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Tên Máy Chủ</th>
-              <th>Server ID</th>
-              <th>Thời Gian Phát Hiện</th>
-              <th>Trạng Thái</th>
-            </tr>
-          </thead>
-          <tbody id="serverTableBody">
-            <tr>
-              <td colspan="5" class="empty-cell">Đang triệu hồi danh sách máy chủ...</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+        <div class="table-wrap">
+          <table class="server-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Tên Máy Chủ</th>
+                <th>Server ID</th>
+                <th>Thời Gian Phát Hiện</th>
+                <th>Trạng Thái</th>
+              </tr>
+            </thead>
+            <tbody id="serverTableBody">
+              <tr>
+                <td colspan="5" class="empty-cell">Đang triệu hồi danh sách máy chủ...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== VIEW 2: WIKI CHUYÊN SÂU ==================== -->
+    <div id="wikiView" class="hidden">
+      <section class="hero-card wiki-hero">
+        <div class="hero-content">
+          <div class="live-pill">
+            <span class="diamond-dot"></span>
+            <span>WIKI TRA CỨU CHUYÊN SÂU • ĐẤU LA ĐẠI LỤC 3D</span>
+          </div>
+          <h1 id="wikiTitle" class="hero-title">THƯ VIỆN HỒN SƯ</h1>
+          <p id="wikiSubtitle" class="hero-desc"></p>
+        </div>
+        <div class="hero-actions">
+          <a id="wikiRefLink" href="https://dldl-wiki.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-arcane btn-link-arcane">
+            📖 XEM DỮ LIỆU GỐC ↗
+          </a>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <div class="panel-controls">
+            <div id="wikiFilterTabs" class="filter-tabs"></div>
+            <div class="search-wrap">
+              <input
+                id="wikiSearchInput"
+                type="search"
+                class="search-input"
+                placeholder="Tìm kiếm trong mục này..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+          <div id="wikiLevelBar" class="level-bar hidden"></div>
+        </div>
+
+        <div id="wikiCardsGrid" class="wiki-grid"></div>
+      </section>
+    </div>
 
     <footer class="footer">
       <div class="footer-divider">
         <span class="diamond-dot"></span>
       </div>
       <p>
-        Đấu La Đại Lục 3D Server Monitor •
+        Đấu La Đại Lục 3D • HSDQ Radar &amp; Wiki Chuyên Sâu • Dữ liệu lưu tại <code>data/servers.json</code>
       </p>
     </footer>
   </main>
 
+  <script src="/wiki-data.js"></script>
   <script src="/app.js"></script>
 </body>
-
 </html>
