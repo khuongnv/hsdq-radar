@@ -107,34 +107,51 @@
     const skills = Array.isArray(item.skillDetails) ? item.skillDetails : [];
     const bones = Array.isArray(item.soulBones) ? item.soulBones : [];
 
+    // Split skills cleanly into Branch 1 (-1) and Branch 2 (-2)
+    const branch1 = [];
+    const branch2 = [];
+    const otherSkills = [];
+    skills.forEach((sk, idx) => {
+      const id = String(sk.id || '');
+      if (/-1$/.test(id)) branch1.push({ sk, idx });
+      else if (/-2$/.test(id)) branch2.push({ sk, idx });
+      else otherSkills.push({ sk, idx });
+    });
+
+    const renderSkillRow = (label, list) => {
+      if (!list.length) return '';
+      return `
+        <div class="sm-branch-group">
+          <div class="sm-branch-label">◆ ${label}</div>
+          <div class="sm-icon-grid sm-grid-4">
+            ${list
+              .map(
+                ({ sk, idx }) => `
+              <button class="sm-icon-card ${idx === 0 ? 'active' : ''}" data-sk-idx="${idx}">
+                ${sk.iconUrl ? `<img src="${esc(sk.iconUrl)}" alt="${esc(sk.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">💍</div>'}
+                <span class="sm-item-name">${esc(sk.name || 'Kỹ năng ' + (idx + 1))}</span>
+                ${sk.type ? `<span class="sm-item-tag">${esc(sk.type)}</span>` : ''}
+              </button>`
+              )
+              .join('')}
+          </div>
+        </div>`;
+    };
+
+    const ringsHtml = skills.length
+      ? `${renderSkillRow('NHÁNH 1 (HỒN HOÀN 1)', branch1)}${renderSkillRow('NHÁNH 2 (HỒN HOÀN 2)', branch2)}${renderSkillRow('KỸ NĂNG KHÁC', otherSkills)}<div id="smSkillDetail" class="sm-detail-panel"></div>`
+      : '<p class="wiki-desc">Chưa có dữ liệu Hồn Hoàn.</p>';
+
     return `
       <div class="sm-tabs">
         <button class="sm-tab active" data-sm-tab="rings">💍 Hồn Hoàn (${skills.length})</button>
         <button class="sm-tab" data-sm-tab="bones">🦴 Hồn Cốt (${bones.length})</button>
       </div>
-      <div id="smTabRings" class="sm-tab-pane">
-        ${
-          skills.length
-            ? `<div class="sm-icon-grid">
-                ${skills
-                  .map(
-                    (sk, i) => `
-                  <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-sk-idx="${i}">
-                    ${sk.iconUrl ? `<img src="${esc(sk.iconUrl)}" alt="${esc(sk.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">💍</div>'}
-                    <span class="sm-item-name">${esc(sk.name || 'Kỹ năng ' + (i + 1))}</span>
-                    ${sk.type ? `<span class="sm-item-tag">${esc(sk.type)}</span>` : ''}
-                  </button>`
-                  )
-                  .join('')}
-              </div>
-              <div id="smSkillDetail" class="sm-detail-panel"></div>`
-            : '<p class="wiki-desc">Chưa có dữ liệu Hồn Hoàn.</p>'
-        }
-      </div>
+      <div id="smTabRings" class="sm-tab-pane">${ringsHtml}</div>
       <div id="smTabBones" class="sm-tab-pane hidden">
         ${
           bones.length
-            ? `<div class="sm-icon-grid">
+            ? `<div class="sm-icon-grid sm-grid-3">
                 ${bones
                   .map(
                     (bn, i) => `

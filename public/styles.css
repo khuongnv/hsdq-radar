@@ -592,8 +592,8 @@ body {
 
 .wiki-modal-dialog {
   width: 100%;
-  max-width: 780px;
-  max-height: 88vh;
+  max-width: 960px;
+  max-height: 90vh;
   background: linear-gradient(160deg, #131f42, #0b1124);
   border: 1px solid var(--border-gold);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
@@ -671,11 +671,38 @@ body {
   box-shadow: 0 0 14px rgba(252, 211, 59, 0.2);
 }
 
+.sm-branch-group {
+  margin-bottom: 14px;
+}
+
+.sm-branch-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--gold-ornate);
+  margin-bottom: 8px;
+}
+
 .sm-icon-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
   gap: 10px;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
+}
+
+.sm-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sm-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 640px) {
+  .sm-grid-4,
+  .sm-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .sm-icon-card {
