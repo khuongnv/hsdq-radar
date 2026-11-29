@@ -118,15 +118,9 @@ function resolveImg(url) {
 
 function normalizeSoulMasters(arr) {
   return arr.map((sm) => ({
+    ...sm,
     id: sm.id || sm.slug || sm._id,
-    name: sm.name || '',
-    title: sm.title || '',
-    rarity: sm.rarity || '',
-    type: sm.type || sm.role || '',
     image: resolveImg(sm.image || sm.avatar || ''),
-    soulRings: Array.isArray(sm.soulRings) ? sm.soulRings : [],
-    soulBones: Array.isArray(sm.soulBones) ? sm.soulBones : [],
-    seventhSkill: sm.seventhSkill || sm.deThatHonKy || null,
   }));
 }
 

@@ -103,65 +103,158 @@
     document.body.style.overflow = '';
   }
 
+  function buildSoulMasterInteractiveHtml(item) {
+    const skills = Array.isArray(item.skillDetails) ? item.skillDetails : [];
+    const bones = Array.isArray(item.soulBones) ? item.soulBones : [];
+
+    return `
+      <div class="sm-tabs">
+        <button class="sm-tab active" data-sm-tab="rings">💍 Hồn Hoàn (${skills.length})</button>
+        <button class="sm-tab" data-sm-tab="bones">🦴 Hồn Cốt (${bones.length})</button>
+      </div>
+      <div id="smTabRings" class="sm-tab-pane">
+        ${
+          skills.length
+            ? `<div class="sm-icon-grid">
+                ${skills
+                  .map(
+                    (sk, i) => `
+                  <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-sk-idx="${i}">
+                    ${sk.iconUrl ? `<img src="${esc(sk.iconUrl)}" alt="${esc(sk.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">💍</div>'}
+                    <span class="sm-item-name">${esc(sk.name || 'Kỹ năng ' + (i + 1))}</span>
+                    ${sk.type ? `<span class="sm-item-tag">${esc(sk.type)}</span>` : ''}
+                  </button>`
+                  )
+                  .join('')}
+              </div>
+              <div id="smSkillDetail" class="sm-detail-panel"></div>`
+            : '<p class="wiki-desc">Chưa có dữ liệu Hồn Hoàn.</p>'
+        }
+      </div>
+      <div id="smTabBones" class="sm-tab-pane hidden">
+        ${
+          bones.length
+            ? `<div class="sm-icon-grid">
+                ${bones
+                  .map(
+                    (bn, i) => `
+                  <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-bn-idx="${i}">
+                    ${bn.iconUrl || bn.image ? `<img src="${esc(bn.iconUrl || bn.image)}" alt="${esc(bn.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">🦴</div>'}
+                    <span class="sm-item-name">${esc(bn.name || bn.position || 'Hồn Cốt ' + (i + 1))}</span>
+                    ${bn.position || bn.slot ? `<span class="sm-item-tag">${esc(bn.position || bn.slot)}</span>` : ''}
+                  </button>`
+                  )
+                  .join('')}
+              </div>
+              <div id="smBoneDetail" class="sm-detail-panel"></div>`
+            : '<p class="wiki-desc">Chưa có dữ liệu Hồn Cốt.</p>'
+        }
+      </div>
+    `;
+  }
+
+  function wireSoulMasterModal(item) {
+    const skills = Array.isArray(item.skillDetails) ? item.skillDetails : [];
+    const bones = Array.isArray(item.soulBones) ? item.soulBones : [];
+
+    const renderSkillDetail = (idx) => {
+      const sk = skills[idx];
+      const box = document.getElementById('smSkillDetail');
+      if (!sk || !box) return;
+      const yearMap = [
+        ['y1k', '1.000 Năm'],
+        ['y10k', '1 Vạn Năm'],
+        ['y25k', '2.5 Vạn Năm'],
+        ['y50k', '5 Vạn Năm'],
+        ['y100k', '10 Vạn Năm'],
+      ];
+      const yearRows = sk.yearEffects
+        ? yearMap
+            .filter(([k]) => sk.yearEffects[k])
+            .map(([k, label]) => `<div class="milestone-row"><b>${label}:</b> ${formatRichText(sk.yearEffects[k])}</div>`)
+            .join('')
+        : '';
+      const notes = Array.isArray(sk.note) && sk.note.length
+        ? sk.note.map((n) => `<div class="milestone-row"><i>💡 ${formatRichText(n)}</i></div>`).join('')
+        : '';
+
+      box.innerHTML = `
+        <div class="detail-box">
+          <div class="detail-box-head">
+            <strong class="text-gold">${esc(sk.name)}</strong>
+            ${sk.type ? `<span class="mini-badge">${esc(sk.type)}</span>` : ''}
+          </div>
+          <div class="rich-content">${formatRichText(sk.description || '')}</div>
+          ${yearRows}
+          ${notes}
+        </div>
+      `;
+    };
+
+    const renderBoneDetail = (idx) => {
+      const bn = bones[idx];
+      const box = document.getElementById('smBoneDetail');
+      if (!bn || !box) return;
+      const effects = Array.isArray(bn.starEffects || bn.effects)
+        ? (bn.starEffects || bn.effects)
+            .map(
+              (e) =>
+                `<div class="milestone-row"><b>${esc(e.starLevel || e.star || e.level || '')}${e.type ? ` (${esc(e.type)})` : ''}:</b> ${formatRichText(e.effect || e.description || '')}</div>`
+            )
+            .join('')
+        : '';
+      box.innerHTML = `
+        <div class="detail-box">
+          <div class="detail-box-head">
+            <strong class="text-gold">${esc(bn.name || bn.position || 'Hồn Cốt')}</strong>
+            ${bn.position || bn.rarity ? `<span class="mini-badge">${esc(bn.position || bn.rarity)}</span>` : ''}
+          </div>
+          ${bn.description || bn.basicEffect ? `<div class="rich-content">${formatRichText(bn.description || bn.basicEffect)}</div>` : ''}
+          ${effects}
+        </div>
+      `;
+    };
+
+    // Tab switching
+    document.querySelectorAll('.sm-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.sm-tab').forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        const isRings = tab.dataset.smTab === 'rings';
+        document.getElementById('smTabRings')?.classList.toggle('hidden', !isRings);
+        document.getElementById('smTabBones')?.classList.toggle('hidden', isRings);
+      });
+    });
+
+    // Click skill icon
+    document.querySelectorAll('[data-sk-idx]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-sk-idx]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderSkillDetail(Number(btn.dataset.skIdx));
+      });
+    });
+
+    // Click bone icon
+    document.querySelectorAll('[data-bn-idx]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-bn-idx]').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderBoneDetail(Number(btn.dataset.bnIdx));
+      });
+    });
+
+    if (skills.length) renderSkillDetail(0);
+    if (bones.length) renderBoneDetail(0);
+  }
+
   function buildItemDetailHtml(section, item) {
+    if (section === 'soul-masters') {
+      return buildSoulMasterInteractiveHtml(item);
+    }
     const blocks = [];
 
-    if (section === 'soul-masters') {
-      if (item.soulRings?.length) {
-        blocks.push(`<h4 class="modal-sec-title">◆ Hồn Hoàn (${item.soulRings.length} kỹ năng)</h4>`);
-        blocks.push(
-          item.soulRings
-            .map(
-              (r) => `
-              <div class="detail-box">
-                <div class="detail-box-head">
-                  <strong>${esc(r.name || r.skillName || 'Kỹ năng')}</strong>
-                  ${r.branch || r.type ? `<span class="mini-badge">${esc(r.branch || r.type)}</span>` : ''}
-                </div>
-                <p>${formatRichText(r.description || r.effect || '')}</p>
-                ${
-                  Array.isArray(r.milestones || r.yearEffects)
-                    ? (r.milestones || r.yearEffects)
-                        .map(
-                          (m) =>
-                            `<div class="milestone-row"><b>${esc(m.year || m.level || m.name || '')}:</b> ${formatRichText(m.effect || m.description || '')}</div>`
-                        )
-                        .join('')
-                    : ''
-                }
-              </div>`
-            )
-            .join('')
-        );
-      }
-      if (item.soulBones?.length) {
-        blocks.push(`<h4 class="modal-sec-title">◆ Hồn Cốt (${item.soulBones.length} vị trí)</h4>`);
-        blocks.push(
-          item.soulBones
-            .map(
-              (b) => `
-              <div class="detail-box">
-                <div class="detail-box-head">
-                  <strong>${esc(b.name || b.position || 'Hồn Cốt')}</strong>
-                  ${b.position ? `<span class="mini-badge">${esc(b.position)}</span>` : ''}
-                </div>
-                <p>${formatRichText(b.description || b.basicEffect || '')}</p>
-                ${
-                  Array.isArray(b.starEffects || b.effects)
-                    ? (b.starEffects || b.effects)
-                        .map(
-                          (e) =>
-                            `<div class="milestone-row"><b>${esc(e.starLevel || e.star || '')}★:</b> ${formatRichText(e.effect || e.description || '')}</div>`
-                        )
-                        .join('')
-                    : ''
-                }
-              </div>`
-            )
-            .join('')
-        );
-      }
-    } else if (section === 'nguyen-hon-tam') {
+    if (section === 'nguyen-hon-tam') {
       if (item.basicStat) blocks.push(`<div class="detail-box"><b>Chỉ số cơ bản:</b><br>${formatRichText(item.basicStat)}</div>`);
       if (item.basicSkill) blocks.push(`<div class="detail-box"><b>Kỹ năng cơ bản:</b><br>${formatRichText(item.basicSkill)}</div>`);
       if (item.starEffects?.length) {
@@ -394,6 +487,9 @@
         const img = item.image || item.avatar || '';
         const sub = [item.rarity, item.type, item.character || item.title].filter(Boolean).join(' • ');
         openModal(item.name, sub, buildItemDetailHtml(activeSection, item), img);
+        if (activeSection === 'soul-masters') {
+          wireSoulMasterModal(item);
+        }
       });
     });
   }
