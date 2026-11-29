@@ -592,8 +592,9 @@ body {
 
 .wiki-modal-dialog {
   width: 100%;
-  max-width: 960px;
-  max-height: 90vh;
+  max-width: 1180px;
+  height: 88vh;
+  max-height: 92vh;
   background: linear-gradient(160deg, #131f42, #0b1124);
   border: 1px solid var(--border-gold);
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
@@ -645,6 +646,120 @@ body {
 }
 
 /* Soul Master Interactive 2-Tab Detail (Hồn Hoàn & Hồn Cốt) */
+/* Soul Master Large Dialog with Internal Sidebar & Top Sub-Tabs */
+.sm-dialog-layout {
+  display: flex;
+  gap: 20px;
+  min-height: 100%;
+}
+
+.sm-dialog-sidebar {
+  width: 210px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-right: 1px solid var(--border-ice);
+  padding-right: 16px;
+}
+
+.sm-side-btn {
+  width: 100%;
+  text-align: left;
+  background: rgba(11, 17, 36, 0.75);
+  border: 1px solid var(--border-ice);
+  color: var(--ice-muted);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 11px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transition: all 0.16s ease;
+}
+
+.sm-side-btn:hover {
+  color: #fff;
+  border-color: var(--gold-ornate);
+}
+
+.sm-side-btn.active {
+  background: linear-gradient(90deg, rgba(39, 57, 113, 0.9), rgba(47, 109, 176, 0.45));
+  border-color: var(--gold-bright);
+  color: var(--gold-pale);
+  box-shadow: 0 0 14px rgba(252, 211, 59, 0.2);
+}
+
+.sm-dialog-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sm-subtabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-ice);
+}
+
+.sm-subtab {
+  background: rgba(11, 17, 36, 0.8);
+  border: 1px solid var(--border-ice);
+  color: var(--ice-muted);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.sm-subtab:hover {
+  color: #fff;
+  border-color: var(--gold-ornate);
+}
+
+.sm-subtab.active {
+  background: var(--indigo-royal);
+  border-color: var(--gold-bright);
+  color: var(--gold-pale);
+  box-shadow: 0 0 12px rgba(252, 211, 59, 0.22);
+}
+
+.sm-mini-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid var(--border-gold);
+}
+
+@media (max-width: 768px) {
+  .sm-dialog-layout {
+    flex-direction: column;
+  }
+  .sm-dialog-sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid var(--border-ice);
+    padding-right: 0;
+    padding-bottom: 12px;
+  }
+  .sm-side-btn {
+    width: auto;
+    flex: 1;
+    justify-content: center;
+  }
+}
+
 .sm-tabs {
   display: flex;
   gap: 10px;

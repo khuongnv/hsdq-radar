@@ -103,69 +103,112 @@
     document.body.style.overflow = '';
   }
 
+  function renderObjectOrText(val) {
+    if (!val) return '';
+    if (typeof val === 'string') return `<div class="rich-content">${formatRichText(val)}</div>`;
+    if (Array.isArray(val)) {
+      return val.map((v) => renderObjectOrText(v)).join('');
+    }
+    if (typeof val === 'object') {
+      const title = val.name || val.title || val.starLevel || val.level || '';
+      const desc = val.description || val.effect || val.content || '';
+      const icon = val.iconUrl || val.image || '';
+      const extra = Object.entries(val)
+        .filter(([k, v]) => !['name', 'title', 'starLevel', 'level', 'description', 'effect', 'content', 'iconUrl', 'image', '_id', 'id', 'type'].includes(k) && v)
+        .map(([k, v]) => `<div class="milestone-row"><b>${esc(k)}:</b> ${renderObjectOrText(v)}</div>`)
+        .join('');
+      return `
+        <div class="detail-box">
+          ${
+            title || icon
+              ? `<div class="detail-box-head">
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    ${icon ? `<img src="${esc(icon)}" class="sm-mini-icon" alt="" />` : ''}
+                    <strong class="text-gold">${esc(title)}</strong>
+                  </div>
+                  ${val.type ? `<span class="mini-badge">${esc(val.type)}</span>` : ''}
+                </div>`
+              : ''
+          }
+          ${desc ? `<div class="rich-content">${formatRichText(desc)}</div>` : ''}
+          ${extra}
+        </div>`;
+    }
+    return '';
+  }
+
+  function hasContent(val) {
+    if (!val) return false;
+    if (typeof val === 'string') return val.trim().length > 0;
+    if (Array.isArray(val)) return val.length > 0;
+    if (typeof val === 'object') return Object.values(val).some(hasContent);
+    return false;
+  }
+
   function buildSoulMasterInteractiveHtml(item) {
     const skills = Array.isArray(item.skillDetails) ? item.skillDetails : [];
     const bones = Array.isArray(item.soulBones) ? item.soulBones : [];
+    const stars = Array.isArray(item.starUpgrades) ? item.starUpgrades : [];
 
-    // Split skills cleanly into Branch 1 (-1) and Branch 2 (-2)
-    const branch1 = [];
-    const branch2 = [];
-    const otherSkills = [];
-    skills.forEach((sk, idx) => {
-      const id = String(sk.id || '');
-      if (/-1$/.test(id)) branch1.push({ sk, idx });
-      else if (/-2$/.test(id)) branch2.push({ sk, idx });
-      else otherSkills.push({ sk, idx });
-    });
-
-    const renderSkillRow = (label, list) => {
-      if (!list.length) return '';
-      return `
-        <div class="sm-branch-group">
-          <div class="sm-branch-label">◆ ${label}</div>
-          <div class="sm-icon-grid sm-grid-4">
-            ${list
-              .map(
-                ({ sk, idx }) => `
-              <button class="sm-icon-card ${idx === 0 ? 'active' : ''}" data-sk-idx="${idx}">
-                ${sk.iconUrl ? `<img src="${esc(sk.iconUrl)}" alt="${esc(sk.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">💍</div>'}
-                <span class="sm-item-name">${esc(sk.name || 'Kỹ năng ' + (idx + 1))}</span>
-                ${sk.type ? `<span class="sm-item-tag">${esc(sk.type)}</span>` : ''}
-              </button>`
-              )
-              .join('')}
-          </div>
-        </div>`;
-    };
-
-    const ringsHtml = skills.length
-      ? `${renderSkillRow('NHÁNH 1 (HỒN HOÀN 1)', branch1)}${renderSkillRow('NHÁNH 2 (HỒN HOÀN 2)', branch2)}${renderSkillRow('KỸ NĂNG KHÁC', otherSkills)}<div id="smSkillDetail" class="sm-detail-panel"></div>`
-      : '<p class="wiki-desc">Chưa có dữ liệu Hồn Hoàn.</p>';
+    const has7th = hasContent(item.seventhSkill);
+    const has8th = hasContent(item.eighthSkill);
+    const has9th = hasContent(item.ninthSkill);
+    const hasTrueBody = hasContent(item.vuHonChanThan);
+    const hasStars = stars.length > 0;
 
     return `
-      <div class="sm-tabs">
-        <button class="sm-tab active" data-sm-tab="rings">💍 Hồn Hoàn (${skills.length})</button>
-        <button class="sm-tab" data-sm-tab="bones">🦴 Hồn Cốt (${bones.length})</button>
-      </div>
-      <div id="smTabRings" class="sm-tab-pane">${ringsHtml}</div>
-      <div id="smTabBones" class="sm-tab-pane hidden">
-        ${
-          bones.length
-            ? `<div class="sm-icon-grid sm-grid-3">
-                ${bones
-                  .map(
-                    (bn, i) => `
-                  <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-bn-idx="${i}">
-                    ${bn.iconUrl || bn.image ? `<img src="${esc(bn.iconUrl || bn.image)}" alt="${esc(bn.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">🦴</div>'}
-                    <span class="sm-item-name">${esc(bn.name || bn.position || 'Hồn Cốt ' + (i + 1))}</span>
-                    ${bn.position || bn.slot ? `<span class="sm-item-tag">${esc(bn.position || bn.slot)}</span>` : ''}
-                  </button>`
-                  )
-                  .join('')}
-              </div>
-              <div id="smBoneDetail" class="sm-detail-panel"></div>`
-            : '<p class="wiki-desc">Chưa có dữ liệu Hồn Cốt.</p>'
-        }
+      <div class="sm-dialog-layout">
+        <aside class="sm-dialog-sidebar">
+          <button class="sm-side-btn active" data-sm-sec="rings">
+            <span>💍</span> Hồn Hoàn
+          </button>
+          <button class="sm-side-btn" data-sm-sec="bones">
+            <span>🦴</span> Hồn Cốt (${bones.length})
+          </button>
+          ${hasTrueBody ? `<button class="sm-side-btn" data-sm-sec="truebody"><span>✨</span> Võ Hồn Chân Thân</button>` : ''}
+          ${hasStars ? `<button class="sm-side-btn" data-sm-sec="stars"><span>⭐</span> Tăng Sao (${stars.length})</button>` : ''}
+        </aside>
+
+        <div class="sm-dialog-content">
+          <!-- SECTION: HỒN HOÀN -->
+          <div id="smSecRings" class="sm-sec-pane">
+            <div class="sm-subtabs">
+              <button class="sm-subtab active" data-ring-tab="b1">Hồn Hoàn Nhánh 1</button>
+              <button class="sm-subtab" data-ring-tab="b2">Hồn Hoàn Nhánh 2</button>
+              ${has7th ? `<button class="sm-subtab" data-ring-tab="s7">Đệ Thất Hồn Kỹ</button>` : ''}
+              ${has8th ? `<button class="sm-subtab" data-ring-tab="s8">Đệ Bát Hồn Kỹ</button>` : ''}
+              ${has9th ? `<button class="sm-subtab" data-ring-tab="s9">Thần Kỹ</button>` : ''}
+            </div>
+            <div id="smRingStage"></div>
+          </div>
+
+          <!-- SECTION: HỒN CỐT -->
+          <div id="smSecBones" class="sm-sec-pane hidden">
+            ${
+              bones.length
+                ? `<div class="sm-icon-grid sm-grid-3">
+                    ${bones
+                      .map(
+                        (bn, i) => `
+                      <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-bn-idx="${i}">
+                        ${bn.iconUrl || bn.image ? `<img src="${esc(bn.iconUrl || bn.image)}" alt="${esc(bn.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">🦴</div>'}
+                        <span class="sm-item-name">${esc(bn.name || bn.position || 'Hồn Cốt ' + (i + 1))}</span>
+                        ${bn.position ? `<span class="sm-item-tag">${esc(bn.position)}</span>` : ''}
+                      </button>`
+                      )
+                      .join('')}
+                  </div>
+                  <div id="smBoneDetail"></div>`
+                : '<p class="wiki-desc">Chưa có dữ liệu Hồn Cốt.</p>'
+            }
+          </div>
+
+          <!-- SECTION: VÕ HỒN CHÂN THÂN -->
+          <div id="smSecTruebody" class="sm-sec-pane hidden"></div>
+
+          <!-- SECTION: TĂNG SAO -->
+          <div id="smSecStars" class="sm-sec-pane hidden"></div>
+        </div>
       </div>
     `;
   }
@@ -173,82 +216,172 @@
   function wireSoulMasterModal(item) {
     const skills = Array.isArray(item.skillDetails) ? item.skillDetails : [];
     const bones = Array.isArray(item.soulBones) ? item.soulBones : [];
+    const stars = Array.isArray(item.starUpgrades) ? item.starUpgrades : [];
 
-    const renderSkillDetail = (idx) => {
-      const sk = skills[idx];
-      const box = document.getElementById('smSkillDetail');
-      if (!sk || !box) return;
-      const yearMap = [
-        ['y1k', '1.000 Năm'],
-        ['y10k', '1 Vạn Năm'],
-        ['y25k', '2.5 Vạn Năm'],
-        ['y50k', '5 Vạn Năm'],
-        ['y100k', '10 Vạn Năm'],
-      ];
-      const yearRows = sk.yearEffects
-        ? yearMap
-            .filter(([k]) => sk.yearEffects[k])
-            .map(([k, label]) => `<div class="milestone-row"><b>${label}:</b> ${formatRichText(sk.yearEffects[k])}</div>`)
-            .join('')
-        : '';
-      const notes = Array.isArray(sk.note) && sk.note.length
-        ? sk.note.map((n) => `<div class="milestone-row"><i>💡 ${formatRichText(n)}</i></div>`).join('')
-        : '';
+    const branch1 = skills.filter((sk) => /-1$/.test(String(sk.id || '')));
+    const branch2 = skills.filter((sk) => /-2$/.test(String(sk.id || '')));
+    const fallbackB1 = branch1.length ? branch1 : skills.slice(0, 4);
+    const fallbackB2 = branch2.length ? branch2 : skills.slice(4);
 
-      box.innerHTML = `
-        <div class="detail-box">
-          <div class="detail-box-head">
-            <strong class="text-gold">${esc(sk.name)}</strong>
-            ${sk.type ? `<span class="mini-badge">${esc(sk.type)}</span>` : ''}
-          </div>
-          <div class="rich-content">${formatRichText(sk.description || '')}</div>
-          ${yearRows}
-          ${notes}
+    const renderSkillList = (list) => {
+      const stage = document.getElementById('smRingStage');
+      if (!stage) return;
+      if (!list.length) {
+        stage.innerHTML = `<p class="wiki-desc">Không có kỹ năng trong nhánh này.</p>`;
+        return;
+      }
+      stage.innerHTML = `
+        <div class="sm-icon-grid sm-grid-4">
+          ${list
+            .map(
+              (sk, i) => `
+            <button class="sm-icon-card ${i === 0 ? 'active' : ''}" data-sk-local="${i}">
+              ${sk.iconUrl ? `<img src="${esc(sk.iconUrl)}" alt="${esc(sk.name)}" class="sm-item-icon" loading="lazy" />` : '<div class="sm-item-icon sm-icon-placeholder">💍</div>'}
+              <span class="sm-item-name">${esc(sk.name)}</span>
+              ${sk.type ? `<span class="sm-item-tag">${esc(sk.type)}</span>` : ''}
+            </button>`
+            )
+            .join('')}
         </div>
+        <div id="smSkillDetail"></div>
       `;
+
+      const showDetail = (idx) => {
+        const sk = list[idx];
+        const box = document.getElementById('smSkillDetail');
+        if (!sk || !box) return;
+        const yearMap = [
+          ['y1k', '1.000 Năm'],
+          ['y10k', '1 Vạn Năm'],
+          ['y25k', '2.5 Vạn Năm'],
+          ['y50k', '5 Vạn Năm'],
+          ['y100k', '10 Vạn Năm'],
+        ];
+        const yearRows = sk.yearEffects
+          ? yearMap
+              .filter(([k]) => sk.yearEffects[k])
+              .map(([k, label]) => `<div class="milestone-row"><b class="hl-gold">${label}:</b> ${formatRichText(sk.yearEffects[k])}</div>`)
+              .join('')
+          : '';
+        const notes =
+          Array.isArray(sk.note) && sk.note.length
+            ? sk.note.map((n) => `<div class="milestone-row"><i>💡 ${formatRichText(n)}</i></div>`).join('')
+            : '';
+
+        box.innerHTML = `
+          <div class="detail-box">
+            <div class="detail-box-head">
+              <strong class="text-gold">${esc(sk.name)}</strong>
+              ${sk.type ? `<span class="mini-badge">${esc(sk.type)}</span>` : ''}
+            </div>
+            <div class="rich-content">${formatRichText(sk.description || '')}</div>
+            ${yearRows}
+            ${notes}
+          </div>
+        `;
+      };
+
+      stage.querySelectorAll('[data-sk-local]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          stage.querySelectorAll('[data-sk-local]').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          showDetail(Number(btn.dataset.skLocal));
+        });
+      });
+      showDetail(0);
+    };
+
+    const renderRingTab = (tabKey) => {
+      const stage = document.getElementById('smRingStage');
+      if (!stage) return;
+      if (tabKey === 'b1') return renderSkillList(fallbackB1);
+      if (tabKey === 'b2') return renderSkillList(fallbackB2);
+      if (tabKey === 's7') {
+        const s7 = item.seventhSkill || {};
+        const labels = [
+          ['y250k', '25 Vạn Năm'],
+          ['y350k', '35 Vạn Năm'],
+          ['y400k', '40 Vạn Năm'],
+          ['y450k', '45 Vạn Năm'],
+          ['y500k', '50 Vạn Năm'],
+        ];
+        stage.innerHTML = labels
+          .filter(([k]) => hasContent(s7[k]))
+          .map(([k, label]) => `<div class="detail-box"><div class="detail-box-head"><strong class="text-gold">Đệ Thất Hồn Kỹ — ${label}</strong></div>${renderObjectOrText(s7[k])}</div>`)
+          .join('') || '<p class="wiki-desc">Chưa có dữ liệu Đệ Thất Hồn Kỹ.</p>';
+        return;
+      }
+      if (tabKey === 's8') {
+        const s8 = item.eighthSkill || {};
+        stage.innerHTML =
+          (hasContent(s8.active) ? `<h4 class="modal-sec-title">◆ Kỹ Năng Chủ Động (Đệ Bát)</h4>${renderObjectOrText(s8.active)}` : '') +
+          (hasContent(s8.passives) ? `<h4 class="modal-sec-title">◆ Kỹ Năng Bị Động (Đệ Bát)</h4>${renderObjectOrText(s8.passives)}` : '');
+        return;
+      }
+      if (tabKey === 's9') {
+        const s9 = item.ninthSkill || {};
+        stage.innerHTML =
+          (hasContent(s9.active) ? `<h4 class="modal-sec-title">◆ Thần Kỹ Chủ Động</h4>${renderObjectOrText(s9.active)}` : '') +
+          (hasContent(s9.passive) ? `<h4 class="modal-sec-title">◆ Thần Kỹ Bị Động</h4>${renderObjectOrText(s9.passive)}` : '');
+      }
     };
 
     const renderBoneDetail = (idx) => {
       const bn = bones[idx];
       const box = document.getElementById('smBoneDetail');
       if (!bn || !box) return;
-      const effects = Array.isArray(bn.starEffects || bn.effects)
-        ? (bn.starEffects || bn.effects)
-            .map(
-              (e) =>
-                `<div class="milestone-row"><b>${esc(e.starLevel || e.star || e.level || '')}${e.type ? ` (${esc(e.type)})` : ''}:</b> ${formatRichText(e.effect || e.description || '')}</div>`
-            )
-            .join('')
-        : '';
-      box.innerHTML = `
-        <div class="detail-box">
-          <div class="detail-box-head">
-            <strong class="text-gold">${esc(bn.name || bn.position || 'Hồn Cốt')}</strong>
-            ${bn.position || bn.rarity ? `<span class="mini-badge">${esc(bn.position || bn.rarity)}</span>` : ''}
-          </div>
-          ${bn.description || bn.basicEffect ? `<div class="rich-content">${formatRichText(bn.description || bn.basicEffect)}</div>` : ''}
-          ${effects}
-        </div>
-      `;
+      const parts = [];
+      if (hasContent(bn.standard)) parts.push(`<h4 class="modal-sec-title">◆ Hồn Cốt Thường</h4>${renderObjectOrText(bn.standard)}`);
+      if (hasContent(bn.mutation)) parts.push(`<h4 class="modal-sec-title">◆ Suy Biến (Đột Biến)</h4>${renderObjectOrText(bn.mutation)}`);
+      if (hasContent(bn.upgrade)) parts.push(`<h4 class="modal-sec-title">◆ Tiến Hóa / Bất Hủ</h4>${renderObjectOrText(bn.upgrade)}`);
+      box.innerHTML = parts.length ? parts.join('') : `<div class="detail-box">${esc(bn.name || 'Hồn Cốt')}</div>`;
     };
 
-    // Tab switching
-    document.querySelectorAll('.sm-tab').forEach((tab) => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('.sm-tab').forEach((t) => t.classList.remove('active'));
-        tab.classList.add('active');
-        const isRings = tab.dataset.smTab === 'rings';
-        document.getElementById('smTabRings')?.classList.toggle('hidden', !isRings);
-        document.getElementById('smTabBones')?.classList.toggle('hidden', isRings);
+    // Populate Võ Hồn Chân Thân
+    const tbEl = document.getElementById('smSecTruebody');
+    if (tbEl && hasContent(item.vuHonChanThan)) {
+      const tb = item.vuHonChanThan;
+      tbEl.innerHTML =
+        (hasContent(tb.trieuHoi) ? `<h4 class="modal-sec-title">◆ Triệu Hồi Chân Thân</h4>${renderObjectOrText(tb.trieuHoi)}` : '') +
+        (hasContent(tb.chuDong) ? `<h4 class="modal-sec-title">◆ Kỹ Năng Chủ Động Chân Thân</h4>${renderObjectOrText(tb.chuDong)}` : '') +
+        (hasContent(tb.biDong) ? `<h4 class="modal-sec-title">◆ Kỹ Năng Bị Động Chân Thân</h4>${renderObjectOrText(tb.biDong)}` : '');
+    }
+
+    // Populate Tăng Sao
+    const stEl = document.getElementById('smSecStars');
+    if (stEl && stars.length) {
+      stEl.innerHTML = stars
+        .map(
+          (st) => `
+          <div class="detail-box">
+            <div class="detail-box-head">
+              <strong class="${st.isRedStar ? 'hl-red' : 'text-gold'}">${st.isRedStar ? '🔴' : '⭐'} ${esc(st.star)} Sao ${st.isRedStar ? '(Sao Đỏ)' : ''}</strong>
+            </div>
+            <div class="rich-content">${formatRichText(st.description || '')}</div>
+          </div>`
+        )
+        .join('');
+    }
+
+    // Dialog Left Sidebar switching
+    document.querySelectorAll('.sm-side-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.sm-side-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const sec = btn.dataset.smSec;
+        document.getElementById('smSecRings')?.classList.toggle('hidden', sec !== 'rings');
+        document.getElementById('smSecBones')?.classList.toggle('hidden', sec !== 'bones');
+        document.getElementById('smSecTruebody')?.classList.toggle('hidden', sec !== 'truebody');
+        document.getElementById('smSecStars')?.classList.toggle('hidden', sec !== 'stars');
       });
     });
 
-    // Click skill icon
-    document.querySelectorAll('[data-sk-idx]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('[data-sk-idx]').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        renderSkillDetail(Number(btn.dataset.skIdx));
+    // Top sub-tabs inside Hồn Hoàn
+    document.querySelectorAll('.sm-subtab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.sm-subtab').forEach((t) => t.classList.remove('active'));
+        tab.classList.add('active');
+        renderRingTab(tab.dataset.ringTab);
       });
     });
 
@@ -261,7 +394,7 @@
       });
     });
 
-    if (skills.length) renderSkillDetail(0);
+    renderRingTab('b1');
     if (bones.length) renderBoneDetail(0);
   }
 
