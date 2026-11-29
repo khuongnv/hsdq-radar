@@ -974,13 +974,14 @@ body {
   color: #fff;
 }
 
-/* Main Container */
+/* Main Container — full width inside main workspace */
 .container {
   position: relative;
   z-index: 5;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 28px 20px 56px;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 24px 28px 48px;
 }
 
 /* Hero Card with Notched Corners */
