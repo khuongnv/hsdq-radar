@@ -213,11 +213,13 @@ const sidebarCloseBtn = document.getElementById('sidebarCloseBtn');
 function closeMobileSidebar() {
   sidebarEl?.classList.remove('open');
   sidebarBackdropEl?.classList.add('hidden');
+  document.body.classList.remove('sidebar-open');
 }
 
 function openMobileSidebar() {
   sidebarEl?.classList.add('open');
   sidebarBackdropEl?.classList.remove('hidden');
+  document.body.classList.add('sidebar-open');
 }
 
 function switchView(viewId) {

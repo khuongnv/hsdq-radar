@@ -1745,3 +1745,23 @@ code {
     display: none;
   }
 }
+
+
+/* Mobile sidebar fix: keep menu button visible whenever topbar is shown,
+   and lock body scroll while the drawer is open */
+@media (max-width: 960px) {
+  .mobile-menu-btn {
+    display: inline-block;
+  }
+  .sidebar {
+    z-index: 50;
+    width: min(280px, 85vw);
+    -webkit-overflow-scrolling: touch;
+  }
+  .sidebar-backdrop {
+    z-index: 45;
+  }
+  body.sidebar-open {
+    overflow: hidden;
+  }
+}

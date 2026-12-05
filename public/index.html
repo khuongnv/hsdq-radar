@@ -35,8 +35,7 @@
 
   <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
 
-  <!-- App Shell: Left Sidebar + Main Workspace -->
-  <div class="app-shell">
+  <!-- Sidebar lives at body level (outside .app-shell stacking context) so it stays above the backdrop on mobile -->
     <aside id="sidebar" class="sidebar">
       <div class="sidebar-header">
         <a href="#radar" class="nav-brand" data-view="radar">
@@ -121,6 +120,8 @@
       </div>
     </aside>
 
+  <!-- App Shell: Main Workspace -->
+  <div class="app-shell">
     <!-- Main Workspace -->
     <main class="main-workspace">
       <!-- ==================== VIEW 1: RADAR MÁY CHỦ ==================== -->
