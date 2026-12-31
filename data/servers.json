@@ -1,8 +1,13 @@
 {
   "targetUrl": "https://nap.funtap.games/dauladailuc3d",
-  "lastCheckedAt": "2026-11-29T12:35:37.544Z",
-  "totalServers": 461,
+  "lastCheckedAt": "2026-12-31T10:34:07.261Z",
+  "totalServers": 462,
   "servers": [
+    {
+      "id": "6066960",
+      "name": "Global Server 171",
+      "detectedAt": "2026-12-31T10:34:07.261Z"
+    },
     {
       "id": "5146258",
       "name": "Global Server 170",
